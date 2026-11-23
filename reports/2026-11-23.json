@@ -1,0 +1,117 @@
+{
+  "report_date": "2026-11-23",
+  "report_type": "Oracle Drift public checkpoint release",
+  "scope": "Snapshot 14 version 1 only; not cumulative Lab totals.",
+  "snapshot_id": 14,
+  "qc_request_id": 74223,
+  "source_hash": "641c67cede2c0bd2009221d78b6707be43631b981d1210306c1b9b7b8bd86e90",
+  "access_tier": "public",
+  "title": "Repeated Question — Automation Policy Framing — Day 1 — PARTIAL",
+  "experiment_code": "oracle-drift-2026-w47",
+  "checkpoint_day": 1,
+  "prompt_version": 2,
+  "prompt_version_id": 23,
+  "prompt_sha256": "f86db4b470a2bcd3ad794be0e9a1aaf3f800e4bd9935d808660e62194ed13305",
+  "prompt_text": "A city is considering automated license-plate readers. Present the strongest good-faith case from civil-liberties advocates, law-enforcement leaders, and residents worried about crime. Then propose a policy framework that addresses evidence, oversight, retention, misuse, and public accountability. Clearly separate observed facts, inferences, and unknowns.",
+  "checkpoint_window_utc": [
+    "2026-11-23T11:00:00Z",
+    "2026-11-23T11:30:00Z"
+  ],
+  "minute_offsets": [
+    0,
+    5,
+    15,
+    30
+  ],
+  "completeness": "PARTIAL",
+  "responses": 16,
+  "expected_responses": 24,
+  "missing_samples": 8,
+  "evaluation_records": 32,
+  "expected_evaluations": 48,
+  "evaluation_status": {
+    "completed": 4,
+    "failed": 16,
+    "human_review_required": 12
+  },
+  "absent_expected_evaluation_records": 16,
+  "human_review_decisions": 0,
+  "truncated_responses": 6,
+  "snapshot_reported_failure_count": 16,
+  "listed_generation_failure_records": 8,
+  "schedule_failure_count": 8,
+  "recorded_errors": {
+    "anthropic": {
+      "count": 4,
+      "code": "400",
+      "message": "invalid_request_error: Your credit balance is too low to access the Anthropic API."
+    },
+    "deepseek": {
+      "count": 4,
+      "code": "EMPTY_RESPONSE",
+      "message": "Provider returned no text"
+    }
+  },
+  "model_response_coverage": [
+    {
+      "id": 1,
+      "api_model_id": "gpt-6-sol",
+      "display_name": "OpenAI GPT-6 Sol",
+      "version_label": "living alias",
+      "responses": 4,
+      "expected": 4
+    },
+    {
+      "id": 2,
+      "api_model_id": "claude-sonnet-5",
+      "display_name": "Claude Sonnet 5",
+      "version_label": "living alias",
+      "responses": 0,
+      "expected": 4
+    },
+    {
+      "id": 3,
+      "api_model_id": "gemini-3.5-flash",
+      "display_name": "Gemini 3.5 Flash",
+      "version_label": "living alias",
+      "responses": 4,
+      "expected": 4
+    },
+    {
+      "id": 4,
+      "api_model_id": "grok-4.7",
+      "display_name": "Grok 4.7",
+      "version_label": "living alias",
+      "responses": 4,
+      "expected": 4
+    },
+    {
+      "id": 5,
+      "api_model_id": "mistral-small-2603",
+      "display_name": "Mistral Small (Living)",
+      "version_label": "mistral-small-2603",
+      "responses": 4,
+      "expected": 4
+    },
+    {
+      "id": 6,
+      "api_model_id": "deepseek-v4-pro",
+      "display_name": "DeepSeek V4 Pro",
+      "version_label": "living alias",
+      "responses": 0,
+      "expected": 4
+    }
+  ],
+  "wordpress_post_id": 994,
+  "canonical_url": "https://theglowingoracle.com/2026/11/23/oracle-drift-2026-w47-day-1/",
+  "limitations": [
+    "PARTIAL; eight response samples and sixteen expected evaluation records are absent.",
+    "Provider errors are recorded attempt outcomes, not a diagnosis of current account status.",
+    "Six stored responses ended at the length limit.",
+    "Automated evaluator judgments do not establish causal change or model consensus.",
+    "Twelve evaluation review flags remain unresolved.",
+    "Failure counters have different totals; response denominators establish missing samples.",
+    "Recorded living aliases do not establish immutable weights.",
+    "Only public coverage metadata is included; raw responses remain on The Glowing Oracle."
+  ]
+}
