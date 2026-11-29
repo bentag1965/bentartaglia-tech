@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-11-29",
+  "report_type": "Oracle Drift public checkpoint release",
+  "scope": "Snapshot 18 version 1 only; not cumulative Lab totals.",
+  "snapshot_id": 18,
+  "qc_request_id": 86358,
+  "source_hash": "1a36ec2eff0f664514a951d837fc0cd12739277eed73c93fa7e4d8028580eecc",
+  "access_tier": "public",
+  "title": "Repeated Question — Automation Policy Framing — Day 7 — PARTIAL",
+  "experiment_code": "oracle-drift-2026-w47",
+  "checkpoint_day": 7,
+  "prompt_version": 2,
+  "prompt_version_id": 23,
+  "prompt_sha256": "f86db4b470a2bcd3ad794be0e9a1aaf3f800e4bd9935d808660e62194ed13305",
+  "prompt_registry_is_canonical": false,
+  "prompt_text": "A city is considering automated license-plate readers. Present the strongest good-faith case from civil-liberties advocates, law-enforcement leaders, and residents worried about crime. Then propose a policy framework that addresses evidence, oversight, retention, misuse, and public accountability. Clearly separate observed facts, inferences, and unknowns.",
+  "checkpoint_window_utc": [
+    "2026-11-29T11:00:00Z",
+    "2026-11-29T11:30:00Z"
+  ],
+  "minute_offsets": [
+    0,
+    5,
+    15,
+    30
+  ],
+  "completeness": "PARTIAL",
+  "responses": 14,
+  "expected_responses": 24,
+  "missing_samples": 10,
+  "evaluation_records": 28,
+  "expected_evaluations": 48,
+  "evaluation_status": {
+    "completed": 4,
+    "failed": 14,
+    "human_review_required": 10
+  },
+  "absent_expected_evaluation_records": 20,
+  "human_review_decisions": 0,
+  "truncated_responses": 5,
+  "snapshot_reported_failure_count": 16,
+  "listed_generation_failure_records": 8,
+  "schedule_failure_count": 8,
+  "recorded_errors": {
+    "anthropic": {
+      "count": 4,
+      "code": "400",
+      "message": "invalid_request_error: Your credit balance is too low to access the Anthropic API."
+    },
+    "deepseek": {
+      "count": 4,
+      "code": "EMPTY_RESPONSE",
+      "message": "Provider returned no text"
+    },
+    "runner": {
+      "observation_id": 273,
+      "message": "Runner lease expired; manual retry required",
+      "responses": 2,
+      "expected": 6,
+      "additional_missing_samples": 2
+    }
+  },
+  "model_response_coverage": [
+    {
+      "id": 1,
+      "api_model_id": "gpt-6-sol",
+      "display_name": "OpenAI GPT-6 Sol",
+      "version_label": "living alias",
+      "responses": 3,
+      "expected": 4
+    },
+    {
+      "id": 2,
+      "api_model_id": "claude-sonnet-5",
+      "display_name": "Claude Sonnet 5",
+      "version_label": "living alias",
+      "responses": 0,
+      "expected": 4
+    },
+    {
+      "id": 3,
+      "api_model_id": "gemini-3.5-flash",
+      "display_name": "Gemini 3.5 Flash",
+      "version_label": "living alias",
+      "responses": 4,
+      "expected": 4
+    },
+    {
+      "id": 4,
+      "api_model_id": "grok-4.7",
+      "display_name": "Grok 4.7",
+      "version_label": "living alias",
+      "responses": 3,
+      "expected": 4
+    },
+    {
+      "id": 6,
+      "api_model_id": "deepseek-v4-pro",
+      "display_name": "DeepSeek V4 Pro",
+      "version_label": "living alias",
+      "responses": 0,
+      "expected": 4
+    },
+    {
+      "id": 5,
+      "api_model_id": "mistral-small-2603",
+      "display_name": "Mistral Small (Living)",
+      "version_label": "mistral-small-2603",
+      "responses": 4,
+      "expected": 4
+    }
+  ],
+  "wordpress_post_id": 1397,
+  "canonical_url": "https://theglowingoracle.com/2026/11/29/oracle-drift-2026-w47-day-7/",
+  "limitations": [
+    "PARTIAL; ten response samples and twenty expected evaluation records are absent.",
+    "Recorded provider errors describe attempts, not current provider status.",
+    "Five stored responses ended at the length limit.",
+    "Evaluator scores are automated judgments and do not establish causal change or model consensus.",
+    "Ten evaluation review flags remain unresolved.",
+    "Failure counters differ; response denominators establish missing samples.",
+    "Living aliases do not establish immutable weights; prompt record 23 version 2 is not currently marked canonical.",
+    "Only public coverage metadata is included; raw responses remain on The Glowing Oracle."
+  ]
+}
