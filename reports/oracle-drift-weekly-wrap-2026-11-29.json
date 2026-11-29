@@ -1,0 +1,43 @@
+{
+  "report_date": "2026-11-29",
+  "report_type": "Oracle Drift weekly public wrap-up",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-29",
+  "access_tier": "public",
+  "wordpress_url": "https://theglowingoracle.com/2026/11/29/oracle-drift-weekly-wrap-2026-11-29/",
+  "source_snapshots": [
+    {
+      "id": 12,
+      "experiment": "oracle-drift-2026-w46",
+      "checkpoint_day": 7,
+      "published_at": "2026-11-22T12:33:31Z",
+      "wordpress_url": "https://theglowingoracle.com/2026/11/22/oracle-drift-2026-w46-day-7/",
+      "source_sha256": "e7b9b3ec7ce35269b6f270a1ccb74dd769b21ca64ea7efdc6f68497f58542791"
+    },
+    {
+      "id": 13,
+      "experiment": "oracle-drift-2026-w47",
+      "checkpoint_day": 0,
+      "published_at": "2026-11-22T12:33:33Z",
+      "wordpress_url": "https://theglowingoracle.com/2026/11/22/oracle-drift-2026-w47-day-0/",
+      "source_sha256": "bbc3d0f808d630bf7cf389a0c6e4975ef9d2b9f070d016a2f9e6375bb5a39869"
+    },
+    {
+      "id": 14,
+      "experiment": "oracle-drift-2026-w47",
+      "checkpoint_day": 1,
+      "published_at": "2026-11-23T12:24:43Z",
+      "wordpress_url": "https://theglowingoracle.com/2026/11/23/oracle-drift-2026-w47-day-1/",
+      "source_sha256": "641c67cede2c0bd2009221d78b6707be43631b981d1210306c1b9b7b8bd86e90"
+    },
+    {
+      "id": 18,
+      "experiment": "oracle-drift-2026-w47",
+      "checkpoint_day": 7,
+      "published_at": "2026-11-29T12:10:31Z",
+      "wordpress_url": "https://theglowingoracle.com/2026/11/29/oracle-drift-2026-w47-day-7/",
+      "source_sha256": "1a36ec2eff0f664514a951d837fc0cd12739277eed73c93fa7e4d8028580eecc"
+    }
+  ],
+  "notes": "Public-tier metadata only. Evaluator scores are automated judgments and do not establish causal change or consensus."
+}
