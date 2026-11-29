@@ -39,5 +39,10 @@
       "source_sha256": "1a36ec2eff0f664514a951d837fc0cd12739277eed73c93fa7e4d8028580eecc"
     }
   ],
-  "notes": "Public-tier metadata only. Evaluator scores are automated judgments and do not establish causal change or consensus."
+  "notes": "Public-tier metadata only. Evaluator scores are automated judgments and do not establish causal change or consensus.",
+  "wordpress_post_id": 1399,
+  "wordpress_published_at": "2026-11-29T13:10:11Z",
+  "archive_html_url": "https://bentartaglia.tech/oracle-drift-weekly-wrap-2026-11-29.html",
+  "archive_html_commit": "67cde86fff99c39b9604b7de7734b569aed73ce2",
+  "archive_index_commit": "4486852cbe2bf1486e2da12727d4a54ed220a6bd"
 }
