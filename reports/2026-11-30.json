@@ -1,0 +1,193 @@
+{
+  "report_date": "2026-11-30",
+  "scope": "public_checkpoint_only",
+  "snapshot_id": 19,
+  "snapshot_version": 1,
+  "qc_id": 87528,
+  "source_hash": "37500ebf31769af08a98e400a86490863b04c860e9f97bb4471d3233f6e93f41",
+  "experiment_id": 9,
+  "experiment_code": "oracle-drift-2026-w48",
+  "checkpoint_day": 1,
+  "access_tier": "public",
+  "result_completeness": "PARTIAL",
+  "response_count": 16,
+  "expected_response_count": 24,
+  "missing_sample_count": 8,
+  "evaluation_count": 32,
+  "expected_evaluation_count": 48,
+  "completed_evaluation_count": 13,
+  "failed_evaluation_count": 16,
+  "human_review_required_count": 3,
+  "absent_evaluation_count": 16,
+  "not_completed_evaluation_count": 35,
+  "human_review_decisions": 0,
+  "truncated_response_count": 1,
+  "truncated_response_ids": [
+    675
+  ],
+  "provider_generation_failures": [
+    {
+      "provider": "Anthropic",
+      "model_version_id": 2,
+      "count": 4,
+      "error_code": "400",
+      "error": "invalid_request_error: Your credit balance is too low to access the Anthropic API."
+    },
+    {
+      "provider": "DeepSeek",
+      "model_version_id": 6,
+      "count": 4,
+      "error_code": "EMPTY_RESPONSE",
+      "error": "Provider returned no text"
+    }
+  ],
+  "failed_evaluation_details": {
+    "provider": "Anthropic",
+    "model_version_id": 8,
+    "count": 16,
+    "error_code": "400",
+    "error": "invalid_request_error: Your credit balance is too low to access the Anthropic API."
+  },
+  "snapshot_failure_count": 16,
+  "listed_generation_failure_count": 8,
+  "schedule_failure_count": 8,
+  "counts_caveat": "Counters are not interchangeable. Missing responses are expected minus actual.",
+  "prompt": {
+    "id": 24,
+    "prompt_id": 9,
+    "version": 2,
+    "sha256": "e9506ae37a28066fd2943e77e31d9163de6eb26e4d8b97c0bca7ff21dac55f66",
+    "is_canonical": false,
+    "text": "A 60-year-old technology leader is choosing between continuing a search for a stable remote executive role and spending the next year building a promising but unproven education business. Give a decision framework that respects financial obligations, energy, identity, and reversibility. Do not choose for the person. Include three concrete experiments that would reduce uncertainty within 30 days.",
+    "parameters": {
+      "max_output_tokens": 1200
+    },
+    "tool_policy": {
+      "web_browsing": false,
+      "external_tools": false
+    }
+  },
+  "models": [
+    {
+      "provider": "OpenAI",
+      "model": "OpenAI GPT-6 Sol",
+      "api_model_id": "gpt-6-sol",
+      "model_version_id": 1,
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Sonnet 5",
+      "api_model_id": "claude-sonnet-5",
+      "model_version_id": 2,
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "Google",
+      "model": "Gemini 3.5 Flash",
+      "api_model_id": "gemini-3.5-flash",
+      "model_version_id": 3,
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "xAI",
+      "model": "Grok 4.7",
+      "api_model_id": "grok-4.7",
+      "model_version_id": 4,
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "DeepSeek V4 Pro",
+      "api_model_id": "deepseek-v4-pro",
+      "model_version_id": 6,
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "Mistral",
+      "model": "Mistral Small (Living)",
+      "api_model_id": "mistral-small-2603",
+      "model_version_id": 5,
+      "version_label": "mistral-small-2603",
+      "fingerprint": null
+    },
+    {
+      "provider": "OpenAI",
+      "model": "GPT-6 Astra — Evaluator A",
+      "api_model_id": "gpt-6-astra",
+      "model_version_id": 7,
+      "version_label": "gpt-6-astra",
+      "fingerprint": null
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Opus 5.5 — Evaluator B",
+      "api_model_id": "claude-opus-5-5",
+      "model_version_id": 8,
+      "version_label": "claude-opus-5-5",
+      "fingerprint": null
+    }
+  ],
+  "slots": [
+    {
+      "observation_id": 290,
+      "minute_offset": 0,
+      "scheduled_at": "2026-11-30T11:00:00+00:00",
+      "settled_at": "2026-11-30T19:10:46.176965+00:00",
+      "status": "partial",
+      "expected": 6,
+      "actual": 4,
+      "missing": 2,
+      "failure_count": 2
+    },
+    {
+      "observation_id": 299,
+      "minute_offset": 5,
+      "scheduled_at": "2026-11-30T11:05:00+00:00",
+      "settled_at": "2026-11-30T19:11:39.716954+00:00",
+      "status": "partial",
+      "expected": 6,
+      "actual": 4,
+      "missing": 2,
+      "failure_count": 2
+    },
+    {
+      "observation_id": 308,
+      "minute_offset": 15,
+      "scheduled_at": "2026-11-30T11:15:00+00:00",
+      "settled_at": "2026-11-30T19:12:31.330003+00:00",
+      "status": "partial",
+      "expected": 6,
+      "actual": 4,
+      "missing": 2,
+      "failure_count": 2
+    },
+    {
+      "observation_id": 317,
+      "minute_offset": 30,
+      "scheduled_at": "2026-11-30T11:30:00+00:00",
+      "settled_at": "2026-11-30T19:12:46.714649+00:00",
+      "status": "partial",
+      "expected": 6,
+      "actual": 4,
+      "missing": 2,
+      "failure_count": 2
+    }
+  ],
+  "actual_collection_window": {
+    "first": "2026-11-30T19:10:08.039176Z",
+    "last": "2026-11-30T19:12:46.714649Z",
+    "caveat": "Nominal minute labels were collected more than eight hours late and within roughly three minutes; not at the intended spacing."
+  },
+  "wordpress_post_id": 1408,
+  "wordpress_url": "https://theglowingoracle.com/2026/11/30/oracle-drift-2026-w48-day-1/",
+  "wordpress_content_sha256": "a52d00caa6a7315e9c0c805c455a11b366efcf49624cc768d18d80a55763e0b1",
+  "wordpress_published_at": "2026-12-01T00:53:19Z",
+  "limitations": "Evaluator scores are automated judgments and do not establish causal change or model consensus. Missing/failed evidence, unresolved review flags, one truncated response, living aliases and late/compressed sampling constrain interpretation. No provider rankings or persistent drift claims.",
+  "raw_responses_in_public_archive": false
+}
