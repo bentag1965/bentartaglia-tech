@@ -1,18 +1,24 @@
 %PDF-1.4
+%¬µ¬∂
+
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<</Type/Catalog/Pages 2 0 R>>
 endobj
+
 2 0 obj
-<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+<</Type/Pages/Kids[6 0 R 8 0 R]/Count 2>>
 endobj
+
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>
 endobj
+
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold>>
 endobj
+
 5 0 obj
-<< /Length 5613 >>
+<</Length 5613>>
 stream
 BT /F2 19 Tf 1 0 0 1 50 745.0 Tm (BEN TARTAGLIA) Tj ET
 BT /F2 10.6 Tf 1 0 0 1 50 717.0 Tm (IT OPERATIONS & INFRASTRUCTURE LEADER) Tj ET
@@ -62,13 +68,16 @@ BT /F1 8.4 Tf 1 0 0 1 60 121.0 Tm (store-and-forward synchronization, and connec
 BT /F2 10 Tf 1 0 0 1 50 97.0 Tm (PROFESSIONAL EXPERIENCE) Tj ET
 BT /F1 7 Tf 1 0 0 1 50 30 Tm (Ben Tartaglia  |  bentartaglia.tech) Tj ET
 BT /F1 7 Tf 1 0 0 1 540 30 Tm (1) Tj ET
+
 endstream
 endobj
+
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 5 0 R>>
 endobj
+
 7 0 obj
-<< /Length 6014 >>
+<</Length 6014>>
 stream
 BT /F2 9 Tf 1 0 0 1 50 745.0 Tm (EYRUS | Manager of IoT Apr 2026 - Aug 2026) Tj ET
 BT /F1 8.4 Tf 1 0 0 1 60 729.0 Tm (- Led IoT infrastructure deployment, testing, lifecycle support, field connectivity, escalation) Tj ET
@@ -121,24 +130,62 @@ BT /F1 8.4 Tf 1 0 0 1 50 97.0 Tm (B.A., Financial Management, Cum Laude - Frankl
 BT /F1 8.4 Tf 1 0 0 1 50 86.0 Tm (\(training\) | Windows Server 2019 Administration training) Tj ET
 BT /F1 7 Tf 1 0 0 1 50 30 Tm (Ben Tartaglia  |  bentartaglia.tech) Tj ET
 BT /F1 7 Tf 1 0 0 1 540 30 Tm (2) Tj ET
+
 endstream
 endobj
+
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Resources<</Font<</F1 3 0 R/F2 4 0 R/helv 9 0 R>>>>/Contents[10 0 R 7 0 R 11 0 R 12 0 R]>>
 endobj
+
+9 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
+endobj
+
+10 0 obj
+<</Length 2>>
+stream
+q
+
+endstream
+endobj
+
+11 0 obj
+<</Length 3>>
+stream
+
+Q
+
+endstream
+endobj
+
+12 0 obj
+<</Length 177/Filter/FlateDecode>>
+stream
+x⁄]Nª
+1ÏÛ˚öÏ&ªA;%ùX»ô”B-¸~'w"(aa2è›q∑*.ê«î<ôPπª˘µﬁ^‘Õ"ïa‘<Ì7º–aE{ñ4jbÉäÜÜılô=w`™EÌåu0ØYÖ≥ú‡¸…I{d´∆øaB»◊È
+vf∞ï{∞–-õåûÊ>„VØÈÎÚ c/'-[Gi=° ã,mîÎÚX∂n]‹ŒΩ.ª=ù
+endstream
+endobj
+
 xref
-0 9
+0 13
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000005930 00000 n 
-0000006066 00000 n 
-0000012131 00000 n 
+0000000016 00000 n 
+0000000062 00000 n 
+0000000120 00000 n 
+0000000184 00000 n 
+0000000253 00000 n 
+0000005917 00000 n 
+0000006039 00000 n 
+0000012104 00000 n 
+0000012259 00000 n 
+0000012348 00000 n 
+0000012399 00000 n 
+0000012451 00000 n 
+
 trailer
-<< /Size 9 /Root 1 0 R >>
+<</Size 13/Root 1 0 R/ID[<1A33C38BC287C3850DC2B2C28D77C3B6><5093A9AB667492FC1760CBBB87B483ED>]>>
 startxref
-12267
+12698
 %%EOF
