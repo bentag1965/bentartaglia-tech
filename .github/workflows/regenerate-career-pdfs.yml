@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [resume.html, executive-impact.html, styles.css, .github/workflows/regenerate-career-pdfs.yml]
+    paths: [resume.html, executive-impact.html, styles.css, career-accomplishments.json, scripts/sync-career-content.mjs, professional.html, index.html, case-studies.html, case-study-international-infrastructure.html, .github/workflows/regenerate-career-pdfs.yml]
 permissions:
   contents: write
 concurrency:
@@ -19,6 +19,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Synchronize career register
+        run: |
+          node scripts/sync-career-content.mjs
+          node scripts/sync-career-content.mjs --check
       - name: Install renderer
         run: |
           npm install --no-save --package-lock=false playwright@1.51.1
@@ -71,9 +75,9 @@ jobs:
             Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
       - name: Publish regenerated downloads
         run: |
-          git add Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
+          git add resume.html executive-impact.html professional.html index.html case-studies.html case-study-international-infrastructure.html career-cover-letter-excerpt.txt Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Regenerate career PDFs from authoritative HTML"
+          git commit -m "Synchronize career register and regenerate PDFs"
           git push origin HEAD:main
