@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-04",
+  "purpose": "Public, approved career accomplishment register; no private evidence or personal contact details.",
+  "accomplishments": [
+    {
+      "id": "HP-INFRA-001",
+      "employer": "Harvest Power",
+      "scope": "International",
+      "locationCount": 34,
+      "locationCountQualifier": "approximately; self-reported",
+      "availability": {
+        "description": "near-four-nines business-unit availability",
+        "qualifier": "retrospective self-report; not audited SLA"
+      },
+      "summary": "Led LAN/WAN and systems modernization across approximately 34 international locations, achieving reported near-four-nines availability.",
+      "details": [
+        "Negotiated ISP service configurations and upload/download capacity",
+        "Coordinated last-mile construction including directional boring, circuit provisioning and hardware installation",
+        "Replaced legacy DSL and cellular primary connections where practical",
+        "Implemented redundant firewalls and cellular failover where a second ISP or fiber was unavailable"
+      ]
+    },
+    {
+      "id": "NB-INFRA-001",
+      "employer": "Neptune Benson",
+      "scope": "International",
+      "locationCount": 5,
+      "summary": "Led network and systems modernization across five international locations.",
+      "details": [
+        "Negotiated ISP service configurations and bandwidth",
+        "Coordinated connectivity and hardware upgrades",
+        "Implemented redundant firewalls and cellular failover where terrestrial alternatives were unavailable"
+      ]
+    },
+    {
+      "id": "NB-LEAD-001",
+      "employer": "Neptune Benson",
+      "summary": "Managed three geographically distributed technicians and a $150,000 hardware replacement and IT services budget.",
+      "directReports": 3,
+      "budgetUSD": 150000
+    },
+    {
+      "id": "NB-ACQ-001",
+      "employer": "Neptune Benson",
+      "summary": "Coordinated acquisition IT integration, including network readdressing and phone-system modernization."
+    }
+  ],
+  "coverLetterReusable": "My international infrastructure modernization experience spans approximately 34 Harvest Power locations and five Neptune Benson locations. I negotiated ISP configurations and bandwidth, coordinated last-mile construction and hardware installation, and implemented redundant firewalls and cellular failover where conventional secondary connectivity was unavailable. At Harvest Power, these efforts achieved reported near-four-nines availability across business units.",
+  "publication": {
+    "caseStudy": "case-study-international-infrastructure.html",
+    "resume": "resume.html",
+    "impact": "executive-impact.html",
+    "pdfWorkflow": ".github/workflows/regenerate-career-pdfs.yml"
+  }
+}
