@@ -1,0 +1,72 @@
+name: Regenerate career PDFs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [resume.html, executive-impact.html, styles.css, .github/workflows/regenerate-career-pdfs.yml]
+permissions:
+  contents: write
+concurrency:
+  group: career-pdfs-main
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install renderer
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y poppler-utils
+      - name: Render authoritative HTML
+        run: |
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import { pathToFileURL } from 'node:url';
+          import { resolve } from 'node:path';
+          const browser = await chromium.launch({headless:true});
+          try {
+            for (const [source,target] of [
+              ['resume.html','Ben_Tartaglia_Resume_2026-10_Updated.pdf'],
+              ['executive-impact.html','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf']
+            ]) {
+              const page = await browser.newPage();
+              await page.route(/^https?:/, route => route.abort());
+              await page.goto(pathToFileURL(resolve(source)).href);
+              await page.emulateMedia({media:'print'});
+              await page.evaluate(() => document.fonts.ready);
+              await page.pdf({path:target,preferCSSPageSize:true,printBackground:true});
+              await page.close();
+            }
+          } finally { await browser.close(); }
+          JS
+      - name: Verify extracted content
+        run: |
+          for pdf in Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf; do
+            pdftotext "$pdf" /tmp/career.txt
+            grep -qi 'Harvest Power' /tmp/career.txt
+            grep -qi 'Neptune Benson' /tmp/career.txt
+            grep -qi 'cellular failover' /tmp/career.txt
+            pdfinfo "$pdf" | grep Pages
+          done
+      - name: Retain review copies
+        uses: actions/upload-artifact@v4
+        with:
+          name: career-pdfs
+          path: |
+            Ben_Tartaglia_Resume_2026-10_Updated.pdf
+            Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
+      - name: Publish regenerated downloads
+        run: |
+          git add Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerate career PDFs from authoritative HTML"
+          git push origin HEAD:main
