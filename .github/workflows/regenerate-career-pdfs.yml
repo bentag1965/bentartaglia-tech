@@ -51,10 +51,15 @@ jobs:
         run: |
           for pdf in Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf; do
             pdftotext "$pdf" /tmp/career.raw
-            tr '\\n' ' ' < /tmp/career.raw | tr -s '[:space:]' ' ' > /tmp/career.txt
-            grep -qi 'Harvest Power' /tmp/career.txt
-            grep -qi 'Neptune Benson' /tmp/career.txt
-            grep -qi 'cellular failover' /tmp/career.txt
+            tr -s '[:space:]' ' ' < /tmp/career.raw > /tmp/career.txt
+            echo "Validating $pdf"
+            for phrase in 'Harvest Power' 'Neptune Benson' 'cellular failover'; do
+              if ! grep -qiF "$phrase" /tmp/career.txt; then
+                echo "::error file=$pdf::Missing required phrase: $phrase"
+                exit 1
+              fi
+              echo "PASS: $phrase"
+            done
             pdfinfo "$pdf" | grep Pages
           done
       - name: Retain review copies
