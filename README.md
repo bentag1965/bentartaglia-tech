@@ -28,3 +28,7 @@ This repository powers [bentartaglia.tech](https://bentartaglia.tech), a profess
 ## Deployment
 
 Designed for static deployment through Cloudflare Pages from the `main` branch.
+
+## Career content maintenance
+
+`career-accomplishments.json` records public career facts, attribution and metric qualifiers for reuse in recruiter-facing content. Keep this register and the HTML résumé, executive impact sheet and case studies aligned. The PDF workflow regenerates the downloadable PDFs from the HTML sources after changes. The register is a seed, not a complete career history; do not treat it as an automatic HTML generator.
