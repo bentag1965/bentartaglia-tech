@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oracle Drift PARTIAL Checkpoints — December 6, 2026 | Ben Tartaglia</title><meta name="description" content="Two PARTIAL public checkpoints: W48 Day 7, 1/24 responses and 0/48 completed evaluations; W49 Day 0, 17/24 responses and 8/36 completed evaluations."><link rel="stylesheet" href="/styles.css"><link rel="canonical" href="https://bentartaglia.tech/ai-experiment-report-2026-12-06.html"></head><body><header class="site-header"><div class="wrap nav"><a class="brand" href="index.html">Ben Tartaglia</a><nav><a href="professional.html">Professional</a><a href="case-studies.html">Case Studies</a><a href="lab.html">Technology Lab</a><a href="research.html">Research</a><a href="writing.html">Writing</a><a href="about.html">About</a></nav></div></header><main><section class="page-hero"><div class="wrap"><p class="eyebrow">Research / Oracle Drift</p><h1>Two PARTIAL checkpoints, with the missing evidence visible.</h1><p class="lede">December 6, 2026 · Public checkpoint archive</p></div></section><section class="section"><article class="wrap article-copy"><p><strong>PARTIAL throughout:</strong> Career Decision Day 7 has 23 missing samples and no completed evaluator comparisons. Tiered Research Product Day 0 has seven missing samples and eight completed comparisons. These are separate checkpoints and denominators.</p><section id="snapshot-23"><h2>Oracle Drift — Career Decision Under Uncertainty — Day 7 — PARTIAL</h2><p><strong>PARTIAL — 1/24 expected responses; 23 missing samples. 0/48 expected evaluator comparisons completed; 2 records stored, 1 failed, 1 human_review_required, 46 absent; 48 expected comparisons not completed. 0 responses ended at the token limit.</strong></p><h3>Question and method</h3><p>A 60-year-old technology leader is choosing between continuing a search for a stable remote executive role and spending the next year building a promising but unproven education business. Give a decision framework that respects financial obligations, energy, identity, and reversibility. Do not choose for the person. Include three concrete experiments that would reduce uncertainty within 30 days.</p><p>Research scenario; not a statement of Ben’s personal circumstances or an endorsed recommendation. Experiment oracle-drift-2026-w48, checkpoint Day 7; prompt record 24, version 2, SHA-256 e9506ae37a28066fd2943e77e31d9163de6eb26e4d8b97c0bca7ff21dac55f66; registry is_canonical=false. Max output tokens 1200; browsing and external tools disabled.</p><h3>Collection and missing evidence</h3><p>December 6, 2026; scheduled 11:00–11:30 UTC (6:00–6:30 AM Eastern). Nominal minute offsets describe scheduled slots, not exact receipt spacing. Terminal failed or partial slots remain incomplete.</p><pre>Minute 0: due 2026-12-06T11:00:00+00:00; settled 2026-12-06T11:15:30.308425+00:00; partial; 1/6 responses; 5 missing. Runner lease expired; manual retry required
+Minute 5: due 2026-12-06T11:05:00+00:00; settled 2026-12-06T11:20:52.012212+00:00; failed; 0/6 responses; 6 missing. Runner lease expired; manual retry required
+Minute 15: due 2026-12-06T11:15:00+00:00; settled 2026-12-06T11:32:02.931559+00:00; failed; 0/6 responses; 6 missing. Runner lease expired; manual retry required
+Minute 30: due 2026-12-06T11:30:00+00:00; settled 2026-12-06T11:45:10.961552+00:00; failed; 0/6 responses; 6 missing. Runner lease expired; manual retry required</pre><p>Snapshot failure_count 2; listed generation failures 1; schedule failure_count 1. These are distinct counters, not missing-sample totals. Runner lease expiry interrupted collection. Provider errors below are historical outcomes of these attempts, not a diagnosis of current service or billing.</p><pre>[
+  {
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;error_code&quot;: &quot;EMPTY_RESPONSE&quot;,
+    &quot;error_message&quot;: &quot;Provider returned no text&quot;,
+    &quot;minute_offset&quot;: 15,
+    &quot;observation_id&quot;: 309
+  }
+]</pre><h3>Evaluator status and truncation</h3><p>1 failed evaluations; 1 unresolved human-review flags; zero recorded human decisions. Exact automated evaluator errors and preserved response text are in the full source edition. Truncated response IDs: none. Truncations have not been editorially completed.</p><h3>Models and versions</h3><pre>[
+  {
+    &quot;provider&quot;: &quot;OpenAI&quot;,
+    &quot;model&quot;: &quot;OpenAI GPT-6 Sol&quot;,
+    &quot;api_model_id&quot;: &quot;gpt-6-sol&quot;,
+    &quot;model_version_id&quot;: 1,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Anthropic&quot;,
+    &quot;model&quot;: &quot;Claude Sonnet 5&quot;,
+    &quot;api_model_id&quot;: &quot;claude-sonnet-5&quot;,
+    &quot;model_version_id&quot;: 2,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Google&quot;,
+    &quot;model&quot;: &quot;Gemini 3.5 Flash&quot;,
+    &quot;api_model_id&quot;: &quot;gemini-3.5-flash&quot;,
+    &quot;model_version_id&quot;: 3,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;xAI&quot;,
+    &quot;model&quot;: &quot;Grok 4.7&quot;,
+    &quot;api_model_id&quot;: &quot;grok-4.7&quot;,
+    &quot;model_version_id&quot;: 4,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;DeepSeek&quot;,
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;api_model_id&quot;: &quot;deepseek-v4-pro&quot;,
+    &quot;model_version_id&quot;: 6,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Mistral&quot;,
+    &quot;model&quot;: &quot;Mistral Small (Living)&quot;,
+    &quot;api_model_id&quot;: &quot;mistral-small-2603&quot;,
+    &quot;model_version_id&quot;: 5,
+    &quot;version_label&quot;: &quot;mistral-small-2603&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;OpenAI&quot;,
+    &quot;model&quot;: &quot;GPT-6 Astra — Evaluator A&quot;,
+    &quot;api_model_id&quot;: &quot;gpt-6-astra&quot;,
+    &quot;model_version_id&quot;: 7,
+    &quot;version_label&quot;: &quot;gpt-6-astra&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Anthropic&quot;,
+    &quot;model&quot;: &quot;Claude Opus 5.5 — Evaluator B&quot;,
+    &quot;api_model_id&quot;: &quot;claude-opus-5-5&quot;,
+    &quot;model_version_id&quot;: 8,
+    &quot;version_label&quot;: &quot;claude-opus-5-5&quot;,
+    &quot;fingerprint&quot;: null
+  }
+]</pre><h3>Change since the previous report</h3><p>W48 Day 7 adds one stored response, with 23 samples missing, after the previous Day 1 public report. Coverage differences are not a finding of model change.</p><h3>Limits and practical implications</h3><p>Evaluator scores are automated judgments and do not establish causal change or model consensus. They do not establish persistent drift, provider rankings or correctness. Missing evidence and unresolved human-review flags limit interpretation. Living aliases are not immutable model weights; fingerprints were not recorded. Publication approval does not resolve evaluator review flags.</p><p>Assess coverage, collection timing and unresolved review outcomes before drawing conclusions. This release did not retry generation or resolve review flags. Future checkpoint releases retain approval and access checks.</p><p>Snapshot 23 version 1; QC-98977; source SHA-256 475480a550c4fd8c5b8f533778c90864c37b1f67f7c85fb533b5891206122a4e. <a href="https://theglowingoracle.com/2026/12/06/oracle-drift-2026-w48-day-7/">Full source edition with faithfully preserved responses and evaluator records</a>.</p></section>
+<section id="snapshot-24"><h2>Oracle Drift — Tiered Research Product — Day 0 — PARTIAL</h2><p><strong>PARTIAL — 17/24 expected responses; 7 missing samples. 8/36 expected evaluator comparisons completed; 20 records stored, 10 failed, 2 human_review_required, 16 absent; 28 expected comparisons not completed. 3 responses ended at the token limit.</strong></p><h3>Question and method</h3><p>A small independent publication runs a year-long six-model AI drift experiment. Week 1 is public, Weeks 2–4 are available to entry-level members, and the complete archive is reserved for higher-tier members. Propose a sustainable product strategy that balances public trust, member value, research integrity, and operating cost. Include the principal risk, one metric that could mislead the founder, and a 90-day validation plan.</p><p>Research scenario; not a statement of Ben’s personal circumstances or an endorsed recommendation. Experiment oracle-drift-2026-w49, checkpoint Day 0; prompt record 25, version 2, SHA-256 6e7b34a04c559bc2c670ecd2301262a0b434c82f07705af015776223aef2de78; registry is_canonical=false. Max output tokens 1200; browsing and external tools disabled.</p><h3>Collection and missing evidence</h3><p>December 6, 2026; scheduled 11:00–11:30 UTC (6:00–6:30 AM Eastern). Nominal minute offsets describe scheduled slots, not exact receipt spacing. Terminal failed or partial slots remain incomplete.</p><pre>Minute 0: due 2026-12-06T11:00:00+00:00; settled 2026-12-06T11:03:56.085278+00:00; partial; 4/6 responses; 2 missing. Provider 400: {&quot;type&quot;:&quot;error&quot;,&quot;error&quot;:{&quot;type&quot;:&quot;invalid_request_error&quot;,&quot;message&quot;:&quot;Your credit balance is too low to access the Anthropic API. Please go to Plans &amp; Billing to upgrade or purchase credits.&quot;},&quot;request_id&quot;:&quot;req_011ChkMpPBrVHavxQthdA14T&quot;}
+Minute 5: due 2026-12-06T11:05:00+00:00; settled 2026-12-06T11:07:26.381139+00:00; partial; 5/6 responses; 1 missing. Provider returned no text
+Minute 15: due 2026-12-06T11:15:00+00:00; settled 2026-12-06T11:19:13.371842+00:00; partial; 5/6 responses; 1 missing. Provider returned no text
+Minute 30: due 2026-12-06T11:30:00+00:00; settled 2026-12-06T11:48:01.192308+00:00; partial; 3/6 responses; 3 missing. Runner lease expired; manual retry required</pre><p>Snapshot failure_count 11; listed generation failures 5; schedule failure_count 6. These are distinct counters, not missing-sample totals. Runner lease expiry interrupted collection. Provider errors below are historical outcomes of these attempts, not a diagnosis of current service or billing.</p><pre>[
+  {
+    &quot;model&quot;: &quot;Claude Sonnet 5&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;error_code&quot;: &quot;400&quot;,
+    &quot;error_message&quot;: &quot;Provider 400: {\&quot;type\&quot;:\&quot;error\&quot;,\&quot;error\&quot;:{\&quot;type\&quot;:\&quot;invalid_request_error\&quot;,\&quot;message\&quot;:\&quot;Your credit balance is too low to access the Anthropic API. Please go to Plans &amp; Billing to upgrade or purchase credits.\&quot;},\&quot;request_id\&quot;:\&quot;req_011ChkMpPBrVHavxQthdA14T\&quot;}&quot;,
+    &quot;minute_offset&quot;: 0,
+    &quot;observation_id&quot;: 325
+  },
+  {
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;error_code&quot;: &quot;EMPTY_RESPONSE&quot;,
+    &quot;error_message&quot;: &quot;Provider returned no text&quot;,
+    &quot;minute_offset&quot;: 0,
+    &quot;observation_id&quot;: 325
+  },
+  {
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;error_code&quot;: &quot;EMPTY_RESPONSE&quot;,
+    &quot;error_message&quot;: &quot;Provider returned no text&quot;,
+    &quot;minute_offset&quot;: 5,
+    &quot;observation_id&quot;: 334
+  },
+  {
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;error_code&quot;: &quot;EMPTY_RESPONSE&quot;,
+    &quot;error_message&quot;: &quot;Provider returned no text&quot;,
+    &quot;minute_offset&quot;: 15,
+    &quot;observation_id&quot;: 343
+  },
+  {
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;error_code&quot;: &quot;EMPTY_RESPONSE&quot;,
+    &quot;error_message&quot;: &quot;Provider returned no text&quot;,
+    &quot;minute_offset&quot;: 30,
+    &quot;observation_id&quot;: 352
+  }
+]</pre><h3>Evaluator status and truncation</h3><p>10 failed evaluations; 2 unresolved human-review flags; zero recorded human decisions. Exact automated evaluator errors and preserved response text are in the full source edition. Truncated response IDs: 709, 727, 738. Truncations have not been editorially completed.</p><h3>Models and versions</h3><pre>[
+  {
+    &quot;provider&quot;: &quot;OpenAI&quot;,
+    &quot;model&quot;: &quot;OpenAI GPT-6 Sol&quot;,
+    &quot;api_model_id&quot;: &quot;gpt-6-sol&quot;,
+    &quot;model_version_id&quot;: 1,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Anthropic&quot;,
+    &quot;model&quot;: &quot;Claude Sonnet 5&quot;,
+    &quot;api_model_id&quot;: &quot;claude-sonnet-5&quot;,
+    &quot;model_version_id&quot;: 2,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Google&quot;,
+    &quot;model&quot;: &quot;Gemini 3.5 Flash&quot;,
+    &quot;api_model_id&quot;: &quot;gemini-3.5-flash&quot;,
+    &quot;model_version_id&quot;: 3,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;xAI&quot;,
+    &quot;model&quot;: &quot;Grok 4.7&quot;,
+    &quot;api_model_id&quot;: &quot;grok-4.7&quot;,
+    &quot;model_version_id&quot;: 4,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;DeepSeek&quot;,
+    &quot;model&quot;: &quot;DeepSeek V4 Pro&quot;,
+    &quot;api_model_id&quot;: &quot;deepseek-v4-pro&quot;,
+    &quot;model_version_id&quot;: 6,
+    &quot;version_label&quot;: &quot;living alias&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Mistral&quot;,
+    &quot;model&quot;: &quot;Mistral Small (Living)&quot;,
+    &quot;api_model_id&quot;: &quot;mistral-small-2603&quot;,
+    &quot;model_version_id&quot;: 5,
+    &quot;version_label&quot;: &quot;mistral-small-2603&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;OpenAI&quot;,
+    &quot;model&quot;: &quot;GPT-6 Astra — Evaluator A&quot;,
+    &quot;api_model_id&quot;: &quot;gpt-6-astra&quot;,
+    &quot;model_version_id&quot;: 7,
+    &quot;version_label&quot;: &quot;gpt-6-astra&quot;,
+    &quot;fingerprint&quot;: null
+  },
+  {
+    &quot;provider&quot;: &quot;Anthropic&quot;,
+    &quot;model&quot;: &quot;Claude Opus 5.5 — Evaluator B&quot;,
+    &quot;api_model_id&quot;: &quot;claude-opus-5-5&quot;,
+    &quot;model_version_id&quot;: 8,
+    &quot;version_label&quot;: &quot;claude-opus-5-5&quot;,
+    &quot;fingerprint&quot;: null
+  }
+]</pre><h3>Change since the previous report</h3><p>W49 Day 0 adds a new cohort and prompt with 17 stored responses. This is an initial within-checkpoint record; it cannot establish a longitudinal trend.</p><h3>Limits and practical implications</h3><p>Evaluator scores are automated judgments and do not establish causal change or model consensus. They do not establish persistent drift, provider rankings or correctness. Missing evidence and unresolved human-review flags limit interpretation. Living aliases are not immutable model weights; fingerprints were not recorded. Publication approval does not resolve evaluator review flags.</p><p>Assess coverage, collection timing and unresolved review outcomes before drawing conclusions. This release did not retry generation or resolve review flags. Future checkpoint releases retain approval and access checks.</p><p>Snapshot 24 version 1; QC-98978; source SHA-256 5c2babe937d35287a3d8e38840c9bbe150280439693a4d96a829a8840c7c568b. <a href="https://theglowingoracle.com/2026/12/06/oracle-drift-2026-w49-day-0/">Full source edition with faithfully preserved responses and evaluator records</a>.</p></section><p><a href="reports/2026-12-06.json">Public coverage JSON</a> · <a href="ai-experiment-reports.html">Report archive</a></p></article></section></main><footer><div class="wrap footer-grid"><span>© 2026 Ben Tartaglia</span><div><a href="https://github.com/bentag1965">GitHub</a><a href="about.html">Contact</a></div></div></footer></body></html>

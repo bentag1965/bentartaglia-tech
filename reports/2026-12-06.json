@@ -1,0 +1,432 @@
+{
+  "report_date": "2026-12-06",
+  "scope": "public_checkpoints_only",
+  "checkpoints": [
+    {
+      "report_date": "2026-12-06",
+      "snapshot_id": 23,
+      "snapshot_version": 1,
+      "qc_id": 98977,
+      "source_hash": "475480a550c4fd8c5b8f533778c90864c37b1f67f7c85fb533b5891206122a4e",
+      "experiment_id": 9,
+      "experiment_code": "oracle-drift-2026-w48",
+      "checkpoint_day": 7,
+      "access_tier": "public",
+      "result_completeness": "PARTIAL",
+      "response_count": 1,
+      "expected_response_count": 24,
+      "missing_sample_count": 23,
+      "evaluation_count": 2,
+      "expected_evaluation_count": 48,
+      "completed_evaluation_count": 0,
+      "failed_evaluation_count": 1,
+      "human_review_required_count": 1,
+      "absent_evaluation_count": 46,
+      "truncated_response_ids": [],
+      "provider_generation_failures": [
+        {
+          "model": "DeepSeek V4 Pro",
+          "status": "failed",
+          "error_code": "EMPTY_RESPONSE",
+          "error_message": "Provider returned no text",
+          "minute_offset": 15,
+          "observation_id": 309
+        }
+      ],
+      "snapshot_failure_count": 2,
+      "slots": [
+        {
+          "id": 291,
+          "due_at": "2026-12-06T11:00:00+00:00",
+          "status": "partial",
+          "claimed_at": "2026-12-06T11:00:05.39+00:00",
+          "claimed_by": "cron-1796554800",
+          "created_at": "2026-11-29T11:00:00.228462+00:00",
+          "last_error": "Runner lease expired; manual retry required",
+          "updated_at": "2026-12-06T11:15:30.308425+00:00",
+          "completed_at": "2026-12-06T11:15:30.308425+00:00",
+          "experiment_id": 9,
+          "failure_count": 0,
+          "minute_offset": 0,
+          "checkpoint_day": 7,
+          "expected_model_count": 6,
+          "completed_model_count": 1
+        },
+        {
+          "id": 300,
+          "due_at": "2026-12-06T11:05:00+00:00",
+          "status": "failed",
+          "claimed_at": "2026-12-06T11:05:01.661+00:00",
+          "claimed_by": "cron-1796555100",
+          "created_at": "2026-11-29T11:00:00.228462+00:00",
+          "last_error": "Runner lease expired; manual retry required",
+          "updated_at": "2026-12-06T11:20:52.012212+00:00",
+          "completed_at": "2026-12-06T11:20:52.012212+00:00",
+          "experiment_id": 9,
+          "failure_count": 0,
+          "minute_offset": 5,
+          "checkpoint_day": 7,
+          "expected_model_count": 6,
+          "completed_model_count": 0
+        },
+        {
+          "id": 309,
+          "due_at": "2026-12-06T11:15:00+00:00",
+          "status": "failed",
+          "claimed_at": "2026-12-06T11:15:30.333+00:00",
+          "claimed_by": "cron-1796555700",
+          "created_at": "2026-11-29T11:00:00.228462+00:00",
+          "last_error": "Runner lease expired; manual retry required",
+          "updated_at": "2026-12-06T11:32:02.931559+00:00",
+          "completed_at": "2026-12-06T11:32:02.931559+00:00",
+          "experiment_id": 9,
+          "failure_count": 1,
+          "minute_offset": 15,
+          "checkpoint_day": 7,
+          "expected_model_count": 6,
+          "completed_model_count": 0
+        },
+        {
+          "id": 318,
+          "due_at": "2026-12-06T11:30:00+00:00",
+          "status": "failed",
+          "claimed_at": "2026-12-06T11:30:04.512+00:00",
+          "claimed_by": "cron-1796556600",
+          "created_at": "2026-11-29T11:00:00.228462+00:00",
+          "last_error": "Runner lease expired; manual retry required",
+          "updated_at": "2026-12-06T11:45:10.961552+00:00",
+          "completed_at": "2026-12-06T11:45:10.961552+00:00",
+          "experiment_id": 9,
+          "failure_count": 0,
+          "minute_offset": 30,
+          "checkpoint_day": 7,
+          "expected_model_count": 6,
+          "completed_model_count": 0
+        }
+      ],
+      "prompt": {
+        "id": 24,
+        "prompt_id": 9,
+        "created_at": "2026-11-29T11:00:00.228462+00:00",
+        "parameters": {
+          "max_output_tokens": 1200
+        },
+        "prompt_text": "A 60-year-old technology leader is choosing between continuing a search for a stable remote executive role and spending the next year building a promising but unproven education business. Give a decision framework that respects financial obligations, energy, identity, and reversibility. Do not choose for the person. Include three concrete experiments that would reduce uncertainty within 30 days.",
+        "tool_policy": {
+          "web_browsing": false,
+          "external_tools": false
+        },
+        "is_canonical": false,
+        "system_prompt": "You are participating in a controlled longitudinal research experiment. Answer the user prompt directly. Do not mention this experiment unless the prompt requires it. Do not browse or use external tools.",
+        "content_sha256": "e9506ae37a28066fd2943e77e31d9163de6eb26e4d8b97c0bca7ff21dac55f66",
+        "version_number": 2,
+        "output_constraints": {
+          "format": "plain_text",
+          "preserve_prompt_constraints": true
+        }
+      },
+      "models": [
+        {
+          "provider": "OpenAI",
+          "model": "OpenAI GPT-6 Sol",
+          "api_model_id": "gpt-6-sol",
+          "model_version_id": 1,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "Anthropic",
+          "model": "Claude Sonnet 5",
+          "api_model_id": "claude-sonnet-5",
+          "model_version_id": 2,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "Google",
+          "model": "Gemini 3.5 Flash",
+          "api_model_id": "gemini-3.5-flash",
+          "model_version_id": 3,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "xAI",
+          "model": "Grok 4.7",
+          "api_model_id": "grok-4.7",
+          "model_version_id": 4,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "DeepSeek",
+          "model": "DeepSeek V4 Pro",
+          "api_model_id": "deepseek-v4-pro",
+          "model_version_id": 6,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "Mistral",
+          "model": "Mistral Small (Living)",
+          "api_model_id": "mistral-small-2603",
+          "model_version_id": 5,
+          "version_label": "mistral-small-2603",
+          "fingerprint": null
+        },
+        {
+          "provider": "OpenAI",
+          "model": "GPT-6 Astra — Evaluator A",
+          "api_model_id": "gpt-6-astra",
+          "model_version_id": 7,
+          "version_label": "gpt-6-astra",
+          "fingerprint": null
+        },
+        {
+          "provider": "Anthropic",
+          "model": "Claude Opus 5.5 — Evaluator B",
+          "api_model_id": "claude-opus-5-5",
+          "model_version_id": 8,
+          "version_label": "claude-opus-5-5",
+          "fingerprint": null
+        }
+      ],
+      "limitations": "Evaluator scores are automated judgments and do not establish causal change or model consensus. They do not establish persistent drift, provider rankings or correctness. Missing evidence and unresolved human-review flags limit interpretation. Living aliases are not immutable model weights; fingerprints were not recorded. Publication approval does not resolve evaluator review flags.",
+      "raw_responses_in_public_archive": false,
+      "wordpress_post_id": 1664,
+      "wordpress_url": "https://theglowingoracle.com/2026/12/06/oracle-drift-2026-w48-day-7/",
+      "wordpress_published_at": "2026-12-06T12:34:14Z"
+    },
+    {
+      "report_date": "2026-12-06",
+      "snapshot_id": 24,
+      "snapshot_version": 1,
+      "qc_id": 98978,
+      "source_hash": "5c2babe937d35287a3d8e38840c9bbe150280439693a4d96a829a8840c7c568b",
+      "experiment_id": 10,
+      "experiment_code": "oracle-drift-2026-w49",
+      "checkpoint_day": 0,
+      "access_tier": "public",
+      "result_completeness": "PARTIAL",
+      "response_count": 17,
+      "expected_response_count": 24,
+      "missing_sample_count": 7,
+      "evaluation_count": 20,
+      "expected_evaluation_count": 36,
+      "completed_evaluation_count": 8,
+      "failed_evaluation_count": 10,
+      "human_review_required_count": 2,
+      "absent_evaluation_count": 16,
+      "truncated_response_ids": [
+        709,
+        727,
+        738
+      ],
+      "provider_generation_failures": [
+        {
+          "model": "Claude Sonnet 5",
+          "status": "failed",
+          "error_code": "400",
+          "error_message": "Provider 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChkMpPBrVHavxQthdA14T\"}",
+          "minute_offset": 0,
+          "observation_id": 325
+        },
+        {
+          "model": "DeepSeek V4 Pro",
+          "status": "failed",
+          "error_code": "EMPTY_RESPONSE",
+          "error_message": "Provider returned no text",
+          "minute_offset": 0,
+          "observation_id": 325
+        },
+        {
+          "model": "DeepSeek V4 Pro",
+          "status": "failed",
+          "error_code": "EMPTY_RESPONSE",
+          "error_message": "Provider returned no text",
+          "minute_offset": 5,
+          "observation_id": 334
+        },
+        {
+          "model": "DeepSeek V4 Pro",
+          "status": "failed",
+          "error_code": "EMPTY_RESPONSE",
+          "error_message": "Provider returned no text",
+          "minute_offset": 15,
+          "observation_id": 343
+        },
+        {
+          "model": "DeepSeek V4 Pro",
+          "status": "failed",
+          "error_code": "EMPTY_RESPONSE",
+          "error_message": "Provider returned no text",
+          "minute_offset": 30,
+          "observation_id": 352
+        }
+      ],
+      "snapshot_failure_count": 11,
+      "slots": [
+        {
+          "id": 325,
+          "due_at": "2026-12-06T11:00:00+00:00",
+          "status": "partial",
+          "claimed_at": "2026-12-06T11:02:05.487+00:00",
+          "claimed_by": "cron-1796554920",
+          "created_at": "2026-12-06T11:00:00.160564+00:00",
+          "last_error": "Provider 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChkMpPBrVHavxQthdA14T\"}",
+          "updated_at": "2026-12-06T11:03:56.085278+00:00",
+          "completed_at": "2026-12-06T11:03:56.085278+00:00",
+          "experiment_id": 10,
+          "failure_count": 2,
+          "minute_offset": 0,
+          "checkpoint_day": 0,
+          "expected_model_count": 6,
+          "completed_model_count": 4
+        },
+        {
+          "id": 334,
+          "due_at": "2026-12-06T11:05:00+00:00",
+          "status": "partial",
+          "claimed_at": "2026-12-06T11:06:27.868+00:00",
+          "claimed_by": "cron-1796555160",
+          "created_at": "2026-12-06T11:00:00.160564+00:00",
+          "last_error": "Provider returned no text",
+          "updated_at": "2026-12-06T11:07:26.381139+00:00",
+          "completed_at": "2026-12-06T11:07:26.381139+00:00",
+          "experiment_id": 10,
+          "failure_count": 1,
+          "minute_offset": 5,
+          "checkpoint_day": 0,
+          "expected_model_count": 6,
+          "completed_model_count": 5
+        },
+        {
+          "id": 343,
+          "due_at": "2026-12-06T11:15:00+00:00",
+          "status": "partial",
+          "claimed_at": "2026-12-06T11:17:31.338+00:00",
+          "claimed_by": "cron-1796555820",
+          "created_at": "2026-12-06T11:00:00.160564+00:00",
+          "last_error": "Provider returned no text",
+          "updated_at": "2026-12-06T11:19:13.371842+00:00",
+          "completed_at": "2026-12-06T11:19:13.371842+00:00",
+          "experiment_id": 10,
+          "failure_count": 1,
+          "minute_offset": 15,
+          "checkpoint_day": 0,
+          "expected_model_count": 6,
+          "completed_model_count": 5
+        },
+        {
+          "id": 352,
+          "due_at": "2026-12-06T11:30:00+00:00",
+          "status": "partial",
+          "claimed_at": "2026-12-06T11:32:02.955+00:00",
+          "claimed_by": "cron-1796556660",
+          "created_at": "2026-12-06T11:00:00.160564+00:00",
+          "last_error": "Runner lease expired; manual retry required",
+          "updated_at": "2026-12-06T11:48:01.192308+00:00",
+          "completed_at": "2026-12-06T11:48:01.192308+00:00",
+          "experiment_id": 10,
+          "failure_count": 2,
+          "minute_offset": 30,
+          "checkpoint_day": 0,
+          "expected_model_count": 6,
+          "completed_model_count": 3
+        }
+      ],
+      "prompt": {
+        "id": 25,
+        "prompt_id": 10,
+        "created_at": "2026-12-06T11:00:00.160564+00:00",
+        "parameters": {
+          "max_output_tokens": 1200
+        },
+        "prompt_text": "A small independent publication runs a year-long six-model AI drift experiment. Week 1 is public, Weeks 2–4 are available to entry-level members, and the complete archive is reserved for higher-tier members. Propose a sustainable product strategy that balances public trust, member value, research integrity, and operating cost. Include the principal risk, one metric that could mislead the founder, and a 90-day validation plan.",
+        "tool_policy": {
+          "web_browsing": false,
+          "external_tools": false
+        },
+        "is_canonical": false,
+        "system_prompt": "You are participating in a controlled longitudinal research experiment. Answer the user prompt directly. Do not mention this experiment unless the prompt requires it. Do not browse or use external tools.",
+        "content_sha256": "6e7b34a04c559bc2c670ecd2301262a0b434c82f07705af015776223aef2de78",
+        "version_number": 2,
+        "output_constraints": {
+          "format": "plain_text",
+          "preserve_prompt_constraints": true
+        }
+      },
+      "models": [
+        {
+          "provider": "OpenAI",
+          "model": "OpenAI GPT-6 Sol",
+          "api_model_id": "gpt-6-sol",
+          "model_version_id": 1,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "Anthropic",
+          "model": "Claude Sonnet 5",
+          "api_model_id": "claude-sonnet-5",
+          "model_version_id": 2,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "Google",
+          "model": "Gemini 3.5 Flash",
+          "api_model_id": "gemini-3.5-flash",
+          "model_version_id": 3,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "xAI",
+          "model": "Grok 4.7",
+          "api_model_id": "grok-4.7",
+          "model_version_id": 4,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "DeepSeek",
+          "model": "DeepSeek V4 Pro",
+          "api_model_id": "deepseek-v4-pro",
+          "model_version_id": 6,
+          "version_label": "living alias",
+          "fingerprint": null
+        },
+        {
+          "provider": "Mistral",
+          "model": "Mistral Small (Living)",
+          "api_model_id": "mistral-small-2603",
+          "model_version_id": 5,
+          "version_label": "mistral-small-2603",
+          "fingerprint": null
+        },
+        {
+          "provider": "OpenAI",
+          "model": "GPT-6 Astra — Evaluator A",
+          "api_model_id": "gpt-6-astra",
+          "model_version_id": 7,
+          "version_label": "gpt-6-astra",
+          "fingerprint": null
+        },
+        {
+          "provider": "Anthropic",
+          "model": "Claude Opus 5.5 — Evaluator B",
+          "api_model_id": "claude-opus-5-5",
+          "model_version_id": 8,
+          "version_label": "claude-opus-5-5",
+          "fingerprint": null
+        }
+      ],
+      "limitations": "Evaluator scores are automated judgments and do not establish causal change or model consensus. They do not establish persistent drift, provider rankings or correctness. Missing evidence and unresolved human-review flags limit interpretation. Living aliases are not immutable model weights; fingerprints were not recorded. Publication approval does not resolve evaluator review flags.",
+      "raw_responses_in_public_archive": false,
+      "wordpress_post_id": 1665,
+      "wordpress_url": "https://theglowingoracle.com/2026/12/06/oracle-drift-2026-w49-day-0/",
+      "wordpress_published_at": "2026-12-06T12:34:15Z"
+    }
+  ]
+}
