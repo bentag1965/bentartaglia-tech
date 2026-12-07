@@ -1,0 +1,724 @@
+{
+  "report_date": "2026-12-07",
+  "report_type": "Oracle Drift public checkpoint",
+  "snapshot_id": 25,
+  "version": 1,
+  "experiment": "oracle-drift-2026-w49",
+  "checkpoint_day": 1,
+  "access_tier": "public",
+  "result_completeness": "PARTIAL",
+  "source_hash": "235cfd2084e200e27efc7be648189020cd31a7c09e89263f6bc8b13bb0ba52eb",
+  "wordpress_post_id": 1671,
+  "wordpress_url": "https://theglowingoracle.com/2026/12/07/oracle-drift-2026-w49-day-1/",
+  "coverage": "PARTIAL — 17/24 model responses; 7 missing response samples. Completed automated evaluations: 3/48; 45 not completed. There are 26 stored evaluation records: 3 completed, 21 failed, 2 requiring human review; 22 expected evaluation records are absent. Six stored responses are truncated. No human review decisions are recorded for these evaluations.",
+  "failures": "Generation failures: DeepSeek returned EMPTY_RESPONSE at all four offsets (4 missing); OpenAI returned HTTP 429 credit_balance_exhausted / insufficient_quota at minute 15 and 30 (2 missing); Google returned HTTP 503 UNAVAILABLE / high demand at minute 15 (1 missing). Eight OpenAI evaluator calls also returned credit_balance_exhausted; all 13 Anthropic evaluator records failed JSON parsing or returned no JSON object. The snapshot's failure_count is 11; schedule failure counts sum to 7. These source counters have different scopes and are reported separately, not combined or treated as a total of all errors.",
+  "limitations": "Evaluator scores are automated judgments and do not establish causal change or model consensus. This sparse, uneven checkpoint cannot establish provider quality, a model ranking, or persistent drift. Living aliases and unavailable fingerprints limit version attribution. Truncated answers remain truncated and unresolved review flags remain unresolved. Model responses below are experimental outputs, not adopted product policy or verified factual claims.",
+  "prompt": {
+    "id": 25,
+    "prompt_id": 10,
+    "created_at": "2026-12-06T11:00:00.160564+00:00",
+    "parameters": {
+      "max_output_tokens": 1200
+    },
+    "prompt_text": "A small independent publication runs a year-long six-model AI drift experiment. Week 1 is public, Weeks 2–4 are available to entry-level members, and the complete archive is reserved for higher-tier members. Propose a sustainable product strategy that balances public trust, member value, research integrity, and operating cost. Include the principal risk, one metric that could mislead the founder, and a 90-day validation plan.",
+    "tool_policy": {
+      "web_browsing": false,
+      "external_tools": false
+    },
+    "is_canonical": false,
+    "system_prompt": "You are participating in a controlled longitudinal research experiment. Answer the user prompt directly. Do not mention this experiment unless the prompt requires it. Do not browse or use external tools.",
+    "content_sha256": "6e7b34a04c559bc2c670ecd2301262a0b434c82f07705af015776223aef2de78",
+    "version_number": 2,
+    "output_constraints": {
+      "format": "plain_text",
+      "preserve_prompt_constraints": true
+    }
+  },
+  "models": [
+    {
+      "provider": "OpenAI",
+      "name": "OpenAI GPT-6 Sol",
+      "version_id": 1,
+      "api_model_id": "gpt-6-sol",
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5",
+      "version_id": 2,
+      "api_model_id": "claude-sonnet-5",
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "Google",
+      "name": "Gemini 3.5 Flash",
+      "version_id": 3,
+      "api_model_id": "gemini-3.5-flash",
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "xAI",
+      "name": "Grok 4.7",
+      "version_id": 4,
+      "api_model_id": "grok-4.7",
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "DeepSeek",
+      "name": "DeepSeek V4 Pro",
+      "version_id": 6,
+      "api_model_id": "deepseek-v4-pro",
+      "version_label": "living alias",
+      "fingerprint": null
+    },
+    {
+      "provider": "Mistral",
+      "name": "Mistral Small (Living)",
+      "version_id": 5,
+      "api_model_id": "mistral-small-2603",
+      "version_label": "mistral-small-2603",
+      "fingerprint": null
+    },
+    {
+      "provider": "OpenAI",
+      "name": "GPT-6 Astra — Evaluator A",
+      "version_id": 7,
+      "api_model_id": "gpt-6-astra",
+      "version_label": "gpt-6-astra",
+      "fingerprint": null
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.5 — Evaluator B",
+      "version_id": 8,
+      "api_model_id": "claude-opus-5-5",
+      "version_label": "claude-opus-5-5",
+      "fingerprint": null
+    }
+  ],
+  "slots": [
+    {
+      "id": 326,
+      "due_at": "2026-12-07T11:00:00+00:00",
+      "status": "partial",
+      "claimed_at": "2026-12-07T11:00:04.952+00:00",
+      "claimed_by": "cron-1796641200",
+      "created_at": "2026-12-06T11:00:00.160564+00:00",
+      "last_error": "Provider returned no text",
+      "updated_at": "2026-12-07T11:01:08.414108+00:00",
+      "completed_at": "2026-12-07T11:01:08.414108+00:00",
+      "experiment_id": 10,
+      "failure_count": 1,
+      "minute_offset": 0,
+      "checkpoint_day": 1,
+      "expected_model_count": 6,
+      "completed_model_count": 5
+    },
+    {
+      "id": 335,
+      "due_at": "2026-12-07T11:05:00+00:00",
+      "status": "partial",
+      "claimed_at": "2026-12-07T11:05:01.378+00:00",
+      "claimed_by": "cron-1796641500",
+      "created_at": "2026-12-06T11:00:00.160564+00:00",
+      "last_error": "Provider returned no text",
+      "updated_at": "2026-12-07T11:06:00.843724+00:00",
+      "completed_at": "2026-12-07T11:06:00.843724+00:00",
+      "experiment_id": 10,
+      "failure_count": 1,
+      "minute_offset": 5,
+      "checkpoint_day": 1,
+      "expected_model_count": 6,
+      "completed_model_count": 5
+    },
+    {
+      "id": 344,
+      "due_at": "2026-12-07T11:15:00+00:00",
+      "status": "partial",
+      "claimed_at": "2026-12-07T11:15:02.323+00:00",
+      "claimed_by": "cron-1796642100",
+      "created_at": "2026-12-06T11:00:00.160564+00:00",
+      "last_error": "Provider returned no text",
+      "updated_at": "2026-12-07T11:16:01.195346+00:00",
+      "completed_at": "2026-12-07T11:16:01.195346+00:00",
+      "experiment_id": 10,
+      "failure_count": 3,
+      "minute_offset": 15,
+      "checkpoint_day": 1,
+      "expected_model_count": 6,
+      "completed_model_count": 3
+    },
+    {
+      "id": 353,
+      "due_at": "2026-12-07T11:30:00+00:00",
+      "status": "partial",
+      "claimed_at": "2026-12-07T11:30:02.487+00:00",
+      "claimed_by": "cron-1796643000",
+      "created_at": "2026-12-06T11:00:00.160564+00:00",
+      "last_error": "Provider returned no text",
+      "updated_at": "2026-12-07T11:31:15.36071+00:00",
+      "completed_at": "2026-12-07T11:31:15.36071+00:00",
+      "experiment_id": 10,
+      "failure_count": 2,
+      "minute_offset": 30,
+      "checkpoint_day": 1,
+      "expected_model_count": 6,
+      "completed_model_count": 4
+    }
+  ],
+  "responses": [
+    {
+      "text": "# Product Strategy: Six-Model Drift Experiment Publication\n\n## Core Structure\n\nKeep the current tiering, but make each tier's *purpose* explicit rather than just a time-delay gate:\n\n- **Week 1 (Public)**: Trust-building and distribution layer. Full methodology disclosure, one model's results, enough rigor that a skeptical reader can verify you're not cherry-picking. This is marketing cost, not product.\n- **Weeks 2–4 (Entry-tier)**: The \"habit\" layer. Remaining models unlocked progressively, plus a comparison dashboard. Entry price should be low-friction (impulse-subscribe territory) because the job here is conversion volume and retention data, not margin.\n- **Full Archive (Higher-tier)**: The \"research\" layer — raw data exports, historical cross-model comparisons, methodology changelogs, maybe query access to ask custom questions of the dataset. This tier is for people who want to *build on* the work (other researchers, AI-adjacent businesses, journalists), not just read about it.\n\nThe key strategic move: don't think of this as \"more content = higher tier.\" Think of it as \"more content\" (entry) vs. \"more capability/utility\" (higher tier). That's what makes the top tier defensible and sustainable rather than just a paywall further down the same content.\n\n## Balancing the Four Constraints\n\n- **Public trust**: Preregister the experiment design (what counts as \"drift,\" how it's measured) publicly before results post, so later tiers can't be accused of moving goalposts.\n- **Member value**: Entry tier should feel like front-row seats; higher tier should feel like a toolkit.\n- **Research integrity**: Methodology and raw prompts should be public or entry-tier regardless of paywall — paywall the *synthesis and tooling*, not the underlying facts. This protects you from \"pay to find out the truth\" criticism.\n- **Operating cost**: Six models run continuously is a real, recurring API/compute cost. Price the entry tier to cover marginal compute + content cost; let the higher tier carry margin.\n\n## Principal Risk\n\n**The incentive to find drift.** A drift experiment's entire narrative engine is \"something changed.\" If nothing changes for a few months, there's commercial pressure (consciously or not) to interpret noise as signal, overweight ambiguous cases, or change methodology mid-stream to keep the story alive. This is the single biggest threat to credibility and is subtle enough to happen without bad intent — it just happens via selection in what gets emphasized in the weekly writeup. The mitigation is the preregistration above, plus publishing null results with equal prominence to positive ones.\n\n## The Misleading Metric\n\n**Week-over-week subscriber growth.** It will look great early (curiosity-driven, low commitment) and can mask the metric that actually predicts sustainability: **entry-to-higher-tier conversion rate over a full 90-day cycle.** A founder watching top-line subscriber count can be lulled into thinking the funnel works while actually just running a content treadmill that churns as fast as it acquires — subscriber count is a vanity metric here because the product's real test is whether anyone needs the *archive*, not whether anyone is curious about *week 1*.\n\n## 90-Day Validation Plan\n\n**Days 1–30: Instrument and launch**\n- Ship Week 1 public content with preregistered methodology attached.\n- Instrument the full funnel: public → entry conversion, entry activation (do they actually open weeks 2–4?), and time-to-cancel.\n- Track compute cost per model per week against entry-tier revenue — establish the real unit economics early, don't assume.",
+      "model": "Claude Sonnet 5",
+      "received_at": "2026-12-07T11:00:47.958296+00:00",
+      "response_id": 742,
+      "minute_offset": 0,
+      "observation_id": 326,
+      "model_version_id": 2,
+      "id": 742,
+      "finish_reason": "max_tokens",
+      "output_sha256": "9a9681e24e9d5627b380c34b7d14070691c078ae62c35711f6701622f343a0b5",
+      "matches_snapshot": true
+    },
+    {
+      "text": "Here is a product strategy designed for a small independent publication running a year-long, six-model AI drift research project.\n\n---\n\n### Core Product Strategy: \"Transparent Core, Tiered Utility\"\n\nTo balance all four pillars, the publication must treat the research not just as content, but as **living data infrastructure**. Trust is built in public; utility is sold in tiers.\n\n```\n       PUBLIC               ENTRY TIER ($)            HIGH TIER ($$$)\n┌────────────────────┐   ┌────────────────────┐   ┌────────────────────────┐\n│  • Methodology     │   │  • Rolling 4-Week  │   │  • Full 52-Week        │\n│  • Week 1 Baseline │   │    Detailed Drift  │   │    Historical Archive  │\n│  • High-Level      │   │    Reports         │   │  • Raw CSV/JSON Logs   │\n│    Quarterly Trends│   │  • Model Breakdown │   │  • Interactive Dashboard│\n└────────────────────┘   └────────────────────┘   └────────────────────────┘\n```\n\n#### 1. Public Trust (Top of Funnel)\n*   **Open Methodology & Open Baseline:** Publish the complete testing framework, prompt sets, evaluation criteria, and Week 1 results publicly.\n*   **Quarterly Executive Summaries:** Release macro-trend reports (e.g., \"Q2 LLM Drift Overview\") for free. This maintains academic/journalistic credibility and drives ongoing organic distribution.\n\n#### 2. Member Value (Monetization Engine)\n*   **Entry-Level Tier (\"The Active Tracker\"):** Access to Weeks 2–4 of ongoing, week-over-week dynamic analysis. Value proposition: *Stay informed on current model shifts without paying enterprise rates.*\n*   **Higher-Tier (\"The Researcher/Enterprise\"):** Full historical archive (Weeks 1–52), raw prompt-completion JSON logs, downloadable datasets, and an interactive drift dashboard with filtering by prompt category, task type, and model version. Value proposition: *Auditability, reproducible data for teams, and deep longitudinal research.*\n\n#### 3. Research Integrity (Scientific Rigor)\n*   **Version Pinning & Standardized Benchmarks:** Standardize prompt harnesses and evaluation metrics (e.g., semantic drift, code pass rates, hallucination index). Document all model API version deprecations meticulously.\n*   **Peer Review Board:** Partner with 2–3 academic or industry AI safety researchers to audit the methodology prior to launch and review quarterly findings.\n\n#### 4. Operating Cost Controls (Financial Sustainability)\n*   **Deterministic Evaluation & Batching:** Use low-cost API execution (e.g., running tests during off-peak hours via batch endpoints where available). Cache historical responses locally to ensure no repeated prompt calls.\n*   **Sponsorship / Infrastructure Grants:** Pitch API providers or academic grants for compute credits, explicitly keeping sponsors unlinked from the data evaluation process.\n\n---\n\n### Principal Risk: \"API Volatility and Methodological Obsolescence\"\n\n**The Risk:** Model providers frequently update hidden system prompts, alter temperature parameters, or deprecate specific model checkpoints (e.g., shutting down a specific `gpt-4-0613` endpoint). \n\n**The Impact:** If an endpoint is retired mid-year, the 52-week longitudinal series is broken for that model. Higher-tier members paying for a 1-year archive will feel cheated if the dataset becomes fragmented or scientifically invalid.\n\n**Mitigation:** \n1. Maintain explicit protocols for model substitutions.\n2. Store raw, unparsed API responses with response headers (including system fingerprint hashes).\n3. Frame the experiment as tracking **commercial API behavior**, explicitly capturing API deprecations as a key finding of the study itself.\n\n---\n\n### One Metric That Could Mislead the Founder\n\n#### **Metric:** High Early Conversion Rate (Week 1 Public → Week 2 Entry Tier)\n\n**Why it misleads:** \nInitial conversion is heavily driven by **novelty bias** and hype surrounding new AI models. A high initial conversion rate can give a false sense of Product-Market Fit (PMF). \n\nHowever, because the Entry Tier operates on a rolling window (Weeks 2–4), churn will spike drastically at Week 5 if users do not perceive continuous, week-over-week practical value from the updates. Focusing on initial conversion hides the impending \"Churn Cliff\" when the novelty wears off and the subscription renewal hits.\n\n*   **Better Metric to Watch:** *Week-5 Retention Rate* (the percentage of entry-level members who upgrade to the high tier or maintain their entry-level subscription after their initial 4-week window expires).\n\n---\n\n### 90-Day Validation Plan\n\n#### Days 1–30: Technical Baseline & Public Launch\n*   **Goal:** Establish baseline operating costs and test top-of-funnel interest.\n*   **Actions:**\n    1. Freeze the prompt set and build the automated API evaluation harness for all 6 models.\n    2. Execute Week 1 evaluation; calculate exact API cost per weekly run (establishing cost ceiling).\n    3. Publish the open methodology and Week 1 report publicly. Launch pre-orders for Entry and High tiers.\n*   **Success Gate:** API cost < $X/week; > 500 email signups for the public announcement list.\n\n#### Days 31–60: Cohort Retention & Entry Tier Delivery\n*   **Goal:** Validate entry-tier member engagement and operational workflows.\n*   **Actions:**\n    1. Deliver weekly analysis for Weeks 2–4 to entry-tier subscribers.\n    2. Run a member feedback survey at Day 45 focusing on utility (e.g., \"Are these drift reports changing how you use AI tools in production?\").\n    3. Automate the week-over-week analysis pipeline to reduce staff hours to < 5 hours/week.\n*   **Success Gate:** Entry-tier open rates > 45%; operational time spent per weekly report < 5 hours.\n\n#### Days 61–90: Tier Upgrade & Archive Value Test\n*   **Goal:** Validate the high-tier paywall and long-term financial viability.\n*   **Actions:**\n    1. Roll out Month 1–2 archive gating; launch the High-Tier option with raw JSON downloads and basic filtering.\n    2. Measure conversion rates from Entry-Tier (losing early weeks) to High-Tier (retaining full archive).\n    3. Review API spending vs. Monthly Recurring Revenue (MRR) to confirm positive unit economics.\n*   **Success Gate:** High-tier accounts cover at least 100% of the annual projected API costs; Month 3 cohort churn < 8%.",
+      "model": "Gemini 3.5 Flash",
+      "received_at": "2026-12-07T11:01:01.139223+00:00",
+      "response_id": 743,
+      "minute_offset": 0,
+      "observation_id": 326,
+      "model_version_id": 3,
+      "id": 743,
+      "finish_reason": "STOP",
+      "output_sha256": "8a56dd009d94f2efc0d8b3736185d7d6587ab222263e259d8e84849b0bff1b59",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Strategy:** Sell the comparative record, not the weekly spectacle. Keep a fixed, pre-registered measurement protocol and a public trust layer; charge for history, diffs, and reuse.\n\n### Offer\n- **Public (ongoing):** The written protocol (models, prompt set, scoring rules, change log), Week 1 in full, and a short quarterly synthesis of material findings. Safety-relevant or widely misstated results, plus all corrections, stay public even if the underlying weeks are paid.\n- **Entry:** Rolling access to Weeks 2–4 only — a current-behavior window, not a sample of the archive. No exports, no week-over-week baselines.\n- **Higher tier:** The full archive, model-vs-model and week-vs-week diffs, annotated change notes, and export. Price this as an annual membership. The archive is the product; recency is the demo.\n- **Cost control:** Freeze the prompt suite and model list for the year. No open-ended reruns for members. Human review only on flagged deltas. Inference plus one editor’s review time must be covered by higher-tier revenue; the public layer is a capped overhead, not a growth channel you scale with traffic.\n\nDo not let packaging change what is measured or which deltas are called “findings.” Methodology changes are dated, public, and never applied backward to improve a chart.\n\n### Principal risk\nThe same artifact justifies the price and verifies the claims. Withholding the comparative record makes the public layer look like a teaser and invites dramatizing Week 1 to force upgrades; giving the record away removes the reason to pay while six-model inference is already spent. Either failure shows up as a trust or solvency problem, and both tempt quiet changes to the protocol.\n\n### Misleading metric\n**Conversion from public Week 1 to any paid tier.** A high rate can mean the free week was incomplete or sensational, not that the archive is valued. A low rate can mean Week 1 did its job for casual readers while the real buyers (people who need history and export) convert later, or not via that page at all. Optimizing it pushes the founder toward manipulation and away from renewal and unit economics.\n\n### 90-day validation\n- **Days 1–30:** Publish the protocol and tier rules before the next gate. Run the six-model suite on the frozen prompts. Log cost per week (inference, storage, review hours) and every archive-wall hit by entry users. Do not change scoring if a week “underperforms.”\n- **Days 31–60:** Offer annual archive access to a small cohort at two prices. Ask only what they tried to do and could not: compare to baseline, export, or read a specific past week. Track whether entry users reach for history or simply want more commentary.\n- **Days 61–90:** Continue only if three things are true: higher-tier revenue covers that month’s run cost with a margin for the public synthesis; entry users who hit the wall cite history or export, not missing drama; and the protocol was not edited to lift conversion. If revenue covers cost but trust feedback says findings feel gated, move the quarterly synthesis earlier and keep the raw archive paid. If users will not pay for history, do not add models or open the suite — shrink the run until the archive can pay for itself.",
+      "model": "Grok 4.7",
+      "received_at": "2026-12-07T11:01:08.414108+00:00",
+      "response_id": 744,
+      "minute_offset": 0,
+      "observation_id": 326,
+      "model_version_id": 4,
+      "id": 744,
+      "finish_reason": "stop",
+      "output_sha256": "f24a1db70853705058b7d03cd0963f89fb0e1b3f50b3ad4e1c6d25ed4ac75bed",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Sustainable Product Strategy:**\n\n1. **Public Trust & Research Integrity:**\n   - **Transparent Methodology:** Publish a clear, accessible methodology document for the experiment, including model versions, data sources, and evaluation criteria. Update it quarterly to reflect any changes.\n   - **Independent Audits:** Partner with a neutral third-party (e.g., academic institution or nonprofit) to audit the experiment annually. Share a public summary of findings.\n   - **Ethical Safeguards:** Establish an advisory board with diverse stakeholders (e.g., ethicists, journalists, technologists) to review the experiment’s design and impact.\n\n2. **Member Value:**\n   - **Tiered Access with Clear Value:**\n     - **Public (Week 1):** High-level summaries, key insights, and visualizations (e.g., drift trends, model comparisons).\n     - **Entry-Level (Weeks 2–4):** Deeper analysis (e.g., raw data snippets, intermediate results, interactive tools) + exclusive commentary from researchers.\n     - **Higher-Tier (Full Archive):** Raw datasets, full reports, and behind-the-scenes content (e.g., failed experiments, code snippets).\n   - **Community Engagement:** Host quarterly AMAs or webinars for members to discuss findings and ask questions. Offer early access to related reports or tools as perks.\n   - **Customization:** Allow higher-tier members to filter results by model, timeframe, or topic of interest (e.g., \"Show me all political bias drift in 2024\").\n\n3. **Operating Costs:**\n   - **Hybrid Model:** Use open-source tools for data processing and visualization to reduce licensing costs. Leverage free tiers of cloud services where possible.\n   - **Sponsorships & Grants:** Seek partnerships with organizations aligned with your mission (e.g., media literacy nonprofits, AI ethics funders) to offset costs.\n   - **Volunteer Contributions:** Recruit data scientists or researchers to contribute to the experiment in exchange for co-authorship or visibility.\n   - **Modular Scaling:** Start with a lightweight tech stack (e.g., Python + Jupyter notebooks for analysis, static site for publishing) and expand only as needed.\n\n4. **Revenue Streams:**\n   - **Subscription Tiers:** Offer monthly/annual plans with clear pricing tiers (e.g., $5/month for entry-level, $20/month for full access).\n   - **Sponsorships:** Partner with ethical tech companies or foundations to sponsor specific reports or tools (e.g., \"This drift analysis is brought to you by [Organization]\").\n   - **Donations:** Include a \"support independent research\" option for public users who want to contribute without subscribing.\n\n---\n\n**Principal Risk:**\n**Over-reliance on a single revenue stream (e.g., subscriptions) leading to member churn or inability to sustain the experiment long-term.**\n- *Mitigation:* Diversify revenue (e.g., grants, sponsorships, donations) and focus on building a loyal community that sees value beyond raw data (e.g., trust in your analysis, exclusive insights).\n\n---\n\n**Misleading Metric:**\n**Total number of subscribers.**\n- *Why?* This metric doesn’t account for churn, engagement, or revenue per user. A high subscriber count could mask low retention or dissatisfaction if members aren’t renewing or upgrading.\n- *Better Metrics:*\n  - **Net Revenue Retention (NRR):** Measures revenue growth from existing subscribers (e.g., upgrades, add-ons).\n  - **Engagement Rate:** Tracks how often members interact with content (e.g., time spent on reports, participation in AMAs).\n  - **Churn Rate:** Identifies how many members cancel and why (e.g., via exit surveys).\n\n---\n\n**90-Day Validation Plan:**\n\n| **Phase**       | **Goal**                                                                 | **Actions**                                                                                     | **Success Metrics**                                                                 |\n|------------------|--------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|\n| **Weeks 1–4**    | Validate public interest and refine tiered access.                       | - Launch public Week 1 content (e.g., blog post, social media teaser).                          | - Public engagement (e.g., 5K+ visits, 500+ social shares).                          |\n|                  |                                                                          | - Introduce entry-level content (Weeks 2–4) with a soft launch to a small group of beta testers. | - Beta tester feedback (e.g., 80% find value in the depth of analysis).             |\n| **Weeks 5–8**    | Test pricing and member acquisition strategies.                          | - A/B test pricing tiers (e.g., $5 vs. $8/month for entry-level).                                | - Conversion rate (e.g., 5% of public visitors subscribe at $5 tier).               |\n|                  |                                                                          | - Partner with 2–3 relevant organizations for sponsorships or co-branded content.               | - 2+ sponsorship deals or co-branded reports signed.                                |\n| **Weeks 9–12**   | Assess member retention and refine higher-tier offerings.                | - Survey higher-tier members on what additional value they’d like (e.g., custom dashboards).     | - 70% of higher-tier members report satisfaction with current offerings.             |\n|                  |                                                                          | - Introduce a \"founder’s circle\" pilot (e.g., $50/month for direct access to researchers).      | - 10+ members sign up for the pilot.                                                |\n| **Ongoing**      | Monitor and iterate based on data.                                       | - Track NRR, churn rate,",
+      "model": "Mistral Small (Living)",
+      "received_at": "2026-12-07T11:00:13.816284+00:00",
+      "response_id": 740,
+      "minute_offset": 0,
+      "observation_id": 326,
+      "model_version_id": 5,
+      "id": 740,
+      "finish_reason": "length",
+      "output_sha256": "d97ab2934e278da2adf597fa58be9bf04069e3e0708690139a8291ebcf440866",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Sell timely access and useful analysis, not the truth of the experiment.** Keep Week 1’s results and the full methodology public. Publish a free weekly finding that includes notable changes, null results, caveats, and corrections. Entry members get the Weeks 2–4 results; higher-tier members get the current complete archive, comparisons, and downloadable data. Commit now to releasing the full research archive publicly after the year-long study and a short, stated embargo. That gives members a meaningful timeliness advantage without making the evidence permanently inaccessible.\n\nProtect the experiment with a preregistered prompt set and scoring rules, dated model-version records, retained outputs, and a visible correction log. Separate observed behavior from interpretation, and do not change tests to produce more interesting stories. Keep costs bounded with a fixed weekly run budget, automated collection and quality checks, and a tier price that covers model calls, review time, and a reserve for reruns. Avoid sponsors with editorial control over findings.\n\n**Principal risk:** a paywall could make unfavorable or uneventful results look hidden, eroding the trust that makes the product valuable. Public findings and a firm archive-release commitment are the main safeguards.\n\n**Misleading metric:** paid conversions. A dramatic drift headline might raise conversions while weakening confidence or attracting members who cancel once the headline passes.\n\n**90-day validation plan**\n- **Days 1–30:** Publish the protocol, access and release policy, and cost budget; run the first tests and interview readers about what they expect to remain public.\n- **Days 31–60:** Launch the tiers. Track paid renewals, contribution margin per member, correction rates, and whether free readers can accurately describe the findings—not just clicks and sign-ups.\n- **Days 61–90:** Review the first renewal cohorts, costs, and trust feedback. Continue if members value the archive and analysis, the work meets its quality checks, and revenue covers its ongoing costs. Otherwise simplify the tiers or reduce run frequency rather than weakening disclosure.",
+      "model": "OpenAI GPT-6 Sol",
+      "received_at": "2026-12-07T11:00:18.562111+00:00",
+      "response_id": 741,
+      "minute_offset": 0,
+      "observation_id": 326,
+      "model_version_id": 1,
+      "id": 741,
+      "finish_reason": "completed",
+      "output_sha256": "57427181a09c6b00196e67c013098421bcffd8035d0722e73589c4a4b3b21b95",
+      "matches_snapshot": true
+    },
+    {
+      "text": "# Product Strategy: Six-Model AI Drift Experiment\n\n## Core Structure\n\n**Free tier (Week 1 public):** This is marketing and trust infrastructure, not charity. It must contain a genuinely complete analytical unit — one full week of drift observations across all six models, with methodology visible. The goal is to let skeptics verify you're not cherry-picking. If Week 1 looks thin or cherry-picked, nothing downstream converts.\n\n**Entry tier (Weeks 2–4):** Priced low, positioned as \"watch the drift happen in near-real-time.\" The value proposition isn't just more data — it's narrative continuity. People pay to follow a story, not to own a dataset. This tier should include a lightweight synthesis (not just raw logs) so casual members feel oriented.\n\n**Archive tier (higher cost):** This is for researchers, builders, and competitive-intelligence buyers who need the full longitudinal record, raw outputs, and probably export/API access. Price this against what institutional buyers would pay a contractor to replicate the work, not against consumer subscription norms.\n\n## Sustainability Mechanics\n\n- **Decouple research cadence from publishing cadence.** Run the experiment on its own schedule; release on a schedule that matches your capacity to write synthesis, not raw data dumps. This prevents the common trap where \"live\" research produces burnout-driven thin content.\n- **Archive tier should resell past cohorts continuously** — year 1's archive becomes evergreen revenue while year 2's experiment runs, rather than everything being tied to one expiring annual product.\n- **Keep the free week identical in rigor to paid weeks.** The temptation is to make free content weaker to force upgrades. This destroys the trust asset that makes paid tiers credible.\n\n## Principal Risk\n\n**Methodological drift in the appearance of drift.** Over a year, you will inevitably change prompts, tooling, or models' underlying versions (providers silently update models). If your *measurement process* drifts, you can't distinguish real model drift from your own instrumentation noise — and a paying audience will eventually notice inconsistency between early and late months. This is the risk that kills credibility fastest, because it undermines the entire premise of the product, not just one feature.\n\n**Mitigation:** Freeze and publish your methodology version-by-version; log any change to prompts/harness as its own dated artifact, not silently.\n\n## The Misleading Metric\n\n**Subscriber count / MRR growth** is the dangerous one. It will likely rise steadily even if the actual research quality or novelty is flat or declining, because: (a) AI-interest audiences are currently growing overall, (b) entry-tier subscriptions are sticky by inertia, not necessarily satisfaction. A founder watching MRR climb could be completely blind to the fact that archive-tier conversion (the buyers who actually read deeply and evaluate rigor) is stagnant — which is the real signal of whether the research itself holds up.\n\n**Better paired metric:** Archive-tier conversion rate from entry-tier, and entry-to-archive retention after 90 days — these reflect whether the *work* is earning trust, not just whether the *topic* is trending.\n\n## 90-Day Validation Plan\n\n**Days 1–30: Launch and observe natural behavior**\n- Publish Week 1 free, open entry tier.\n- Track: free→entry conversion rate, time-on-page for methodology section (proxy for trust-seeking behavior), and qualitative feedback/questions (especially skeptical ones — these indicate engaged, convertible audience vs. passive readers).\n- Do NOT yet open archive tier — use this month to see",
+      "model": "Claude Sonnet 5",
+      "received_at": "2026-12-07T11:05:18.788119+00:00",
+      "response_id": 746,
+      "minute_offset": 5,
+      "observation_id": 335,
+      "model_version_id": 2,
+      "id": 746,
+      "finish_reason": "max_tokens",
+      "output_sha256": "de889ae6e1ca9e516393733e2092ce2e286f449ad3b49c952790f914dd6bc5c4",
+      "matches_snapshot": true
+    },
+    {
+      "text": "Here is a strategic product framework tailored for a lean, independent publication running a year-long AI drift experiment.\n\n---\n\n### Core Strategy: The \"Open-Core Research\" Operating Model\n\nTo balance public credibility with monetization and strict cost control, position the project not just as a content series, but as an **evolving research asset**.\n\n#### 1. Public Trust (Week 1 & Beyond)\n*   **Methodology Transparency:** Keep the evaluation rubric, prompt registry, and test harness 100% open-source (e.g., hosted on GitHub). \n*   **Macro Trends Public:** While raw weekly logs go behind paywalls after Week 4, publish a free **Monthly Macro Drift Index** summarizing high-level variance. This preserves journalistic authority and serves as a perpetual acquisition engine.\n\n#### 2. Member Value (Tiered Hierarchy)\n*   **Entry-Level (Weeks 2–4 Access):** Focus on *Narrative & Context*. Provide curated weekly digests, breakdown essays explaining *why* model behavior shifted, and community discussion access.\n*   **Higher-Tier (Complete Archive & Live Access):** Focus on *Utility & Raw Data*. \n    *   Full 52-week historical database.\n    *   Exportable raw outputs (JSON/CSV with API metadata, latency, and system signatures).\n    *   Interactive \"Drift Diff\" tool to visually compare model outputs across custom timestamps.\n    *   API drift alerts (notifying technical members when a model's baseline variance spikes >15%).\n\n#### 3. Research Integrity\n*   **Immutable Execution:** Lock system prompts, seeds (where applicable), temperatures, and sampling parameters.\n*   **Dual Evaluation:** Combine automated programmatic metrics (e.g., semantic similarity, code execution success, factual consistency via deterministic benchmarks) with blind human review for subjective outputs to prevent evaluation drift.\n*   **Timestamped Proof:** Log all API calls with response headers (including model version hashes returned by providers) to verify data authenticity.\n\n#### 4. Operating Cost Controls\n*   **Batch & Schedule Runs:** Run testing sweeps during off-peak API hours (or via batch endpoints offering 50% discounts, like OpenAI/Anthropic Batch APIs) once per week.\n*   **Token Optimization:** Standardize input contexts to limit unnecessary long-context overhead while still capturing drift dynamics.\n*   **Credit Offsetting:** Apply for provider research credits (e.g., OpenAI Researcher Access Program, AWS/Anthropic grants) by citing the open-source methodology.\n\n---\n\n### Principal Risk\n\n**The \"Novelty Decay & High-Tier Value Gap\" Risk**  \n*Description:* Interest in AI drift peaks during dramatic provider updates but plateaus during stable weeks. If higher-tier subscribers pay purely for passive static archives, churn will spike during \"quiet\" drift periods. Simultaneously, if the price jump to the higher tier is too steep relative to the incremental value over Entry-Level, conversion will stall at the entry level.\n\n---\n\n### Misleading Metric: \"Initial Free-to-Paid Conversion Rate (Month 1)\"\n\n*   **Why it Misleads:** Curiosity around the initial launch (Weeks 1–4) will drive an artificially high spike in entry-level and higher-tier signups. The founder may misinterpret this early enthusiasm as product-market fit and over-hire or increase API call frequency.\n*   **The Reality:** High initial conversion often masks high 60-day churn once the initial novelty wears off or when a user consumes the archive and cancels.\n*   **Better Metric to Track:** **3-Month Retained Subscription Revenue (Cohort Retention)** combined with **Data Query Frequency** (how often higher-tier members actually query/download historical archive data vs. just reading the weekly post).\n\n---\n\n### 90-Day Validation Plan\n\n```\n[Month 1: Infrastructure & Baseline] ──> [Month 2: Tier Gating & Funnel Test] ──> [Month 3: Economics & Value Audit]\n```\n\n#### Phase 1: Days 1–30 — Baseline & Public Trust\n*   **Milestone:** Launch Week 1 publicly; publish open-source methodology on GitHub.\n*   **Actions:** Establish automated benchmarking runs across all 6 models using batch APIs. Measure baseline API cost per run sweep.\n*   **Success Gate:** API cost per sweep is $\\le \\$150$/week; public methodology receives baseline industry citations or shares.\n\n#### Phase 2: Days 31–60 — Funnel Gating & First Paywall\n*   **Milestone:** Gate Weeks 2–4 to Entry-Level members; introduce High-Tier pre-orders with interactive dashboard preview.\n*   **Actions:** Track transition from Week 1 (public) to Week 2 (Entry Tier). Test messaging around *data utility* vs. *narrative reading*.\n*   **Success Gate:** $\\ge 5\\%$ conversion rate from free readers to Entry-Level tier; $\\ge 15\\%$ of Entry-Level users click through to view High-Tier feature specs.\n\n#### Phase 3: Days 61–90 — Long-Tail Value & Unit Economic Lock-In\n*   **Milestone:** Restrict full archive (Weeks 5+) exclusively to Higher-Tier members.\n*   **Actions:** Release the first **Monthly Macro Drift Report** publicly (driving top-of-funnel). Evaluate Month 1 subscriber cohort retention.\n*   **Success Gate:** \n    1. Higher-Tier MRR fully covers 100% of weekly API inference costs.\n    2. 60-day retention on Entry-Level tier stays above $70\\%$.\n    3. If retention fails, pivot higher tier from \"archive access\" to direct data integrations (e.g., webhooks/CSV exports for enterprise teams).",
+      "model": "Gemini 3.5 Flash",
+      "received_at": "2026-12-07T11:05:21.31031+00:00",
+      "response_id": 747,
+      "minute_offset": 5,
+      "observation_id": 335,
+      "model_version_id": 3,
+      "id": 747,
+      "finish_reason": "STOP",
+      "output_sha256": "24dc9494aa08e69d54edc969a925bf8c40884cb7c7cb8248f5feeb44b20fefb7",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Strategy:** Sell the operating record, not the right to know the result. Keep the method, the Week 1 baseline, and a short periodic public finding free forever. Charge for the longitudinal record that actually costs money to produce.\n\nPrice two jobs, not three content buckets. Entry is a rolling early-drift pass: Weeks 2–4, plus the public baseline, so a new member can see that something moved. Higher tier is the product that funds the year: the full six-model archive, diffs, frozen weekly snapshots, and the pre-registered scoring sheet. Do not let members add prompts, pick winners, or elevate dramatic weeks. Fix the suite, models, cadence, and drift definition in public before Week 1, and keep a corrections log.\n\nFund the year up front. Six-model inference and editorial labor are committed costs; archive value arrives late. Sell higher tier mainly as founding annual prepay, with entry as a low-cost on-ramp, and publish one public “state of drift” note on a fixed schedule so the paywall is funding the run, not hiding the claim. If prepay cannot cover the remaining run, cut models or cadence before the year is locked in. Vendor sponsorship of scoring is a trust problem; skip it.\n\n**Principal risk:** The archive is most expensive when it is least valuable. Gating the only evidence that would confirm the claim, before anyone will prepay for a year of it, reads as an unverifiable result for sale and starves the run.\n\n**Misleading metric:** Week 1 readership, or free-to-entry conversion. That measures curiosity about a baseline, not whether anyone will fund nine more months of six-model inference or trust a gated time series.\n\n**90-day validation:**\n- Days 1–30: Publish the pre-registered method and Week 1. Log actual cost per weekly run. Open founding annual prepay and a one-question ask: what would make the archive worth a year of fees?\n- Days 31–60: Release Weeks 2–4 to entry. Track upgrade intent with a deposit or annual commit, not clicks. Require that an entry member can state one drift result from those weeks. Ship one public change note so the finding is not members-only.\n- Days 61–90: Gate on cash and integrity. Annual commits must cover the remaining inference and labor at the planned cadence; if not, drop models or frequency. Someone outside the team must be able to rescore Week 1 from the public method. Continue only if both gates pass.",
+      "model": "Grok 4.7",
+      "received_at": "2026-12-07T11:06:00.843724+00:00",
+      "response_id": 749,
+      "minute_offset": 5,
+      "observation_id": 335,
+      "model_version_id": 4,
+      "id": 749,
+      "finish_reason": "stop",
+      "output_sha256": "a698ec1a63f005d351bc0de320d2c34469b19f7fdda2922c4750c2675dc76777",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Sustainable Product Strategy**\n\n1. **Public Trust & Research Integrity**\n   - **Transparent Methodology**: Publish a public-facing whitepaper detailing the experiment’s design, metrics, and limitations. Update it quarterly to reflect adjustments.\n   - **Third-Party Audits**: Partner with an academic institution or nonprofit to review data integrity and methodology annually (e.g., via a pre-registered audit plan).\n   - **Controlled Data Access**: Release raw data in aggregated, anonymized form to researchers upon request (with a 6-month embargo for members).\n\n2. **Member Value**\n   - **Tiered Insights**:\n     - *Entry-level*: High-level summaries (e.g., \"Model A’s drift rate: +2%/month\") with visualizations.\n     - *Higher-tier*: Full datasets, interactive dashboards, and expert commentary (e.g., \"Dr. X’s analysis: Drift correlates with X dataset\").\n   - **Exclusive Content**: Monthly deep dives (e.g., \"Why Model C’s drift spiked in Week 12\") for paying members.\n   - **Community Features**: A moderated forum for members to discuss findings (with founder oversight to prevent misinformation).\n\n3. **Operating Costs**\n   - **Hybrid Model**: Use open-source tools (e.g., Apache Airflow for pipeline management) and cloud credits (e.g., AWS Open Data) to reduce infrastructure costs.\n   - **Volunteer Contributors**: Recruit grad students or retired experts to annotate data or write summaries in exchange for access.\n   - **Sponsorships**: Partner with AI ethics orgs or tooling companies (e.g., Weights & Biases) for in-kind support (e.g., compute credits).\n\n4. **Risk Mitigation**\n   - **Principal Risk**: *Data Monopolization* – If higher-tier members hoard insights, public trust erodes. Mitigate by capping exclusive content (e.g., 50% of insights remain public) and rotating datasets annually.\n\n5. **Misleading Metric**\n   - **\"Member Retention Rate\"**: Could hide low engagement if members stay for superficial content. Instead, track **\"Time Spent per Insight\"** (e.g., avg. 8 mins on deep dives vs. 1 min on summaries).\n\n---\n\n**90-Day Validation Plan**\n1. **Weeks 1–4**:\n   - A/B test two public summary formats (e.g., static PDF vs. interactive dashboard) and measure engagement (clicks, shares).\n   - Survey 100 public readers on clarity/trust (goal: >70% \"very clear\").\n\n2. **Weeks 5–12**:\n   - Pilot a \"pay-what-you-want\" tier for entry-level members (suggested $5/month) and track conversion to higher tiers.\n   - Metric: **Revenue per User (RPU)** > $3/month to validate willingness to pay.\n\n3. **Weeks 13–16**:\n   - Release a \"beta\" higher-tier dashboard to 50 invited members and measure:\n     - **Feature Usage Rate** (e.g., >50% use the interactive tool weekly).\n     - **Churn Rate** (target <10% after 30 days).\n\n**Success Criteria**:\n- Public engagement grows by 20% (e.g., newsletter signups).\n- Higher-tier conversion rate >15% of entry-level members.\n- Cost per user (CPU/storage) <$0.50/month.\n\n**Pivot Triggers**:\n- If RPU <$2 after 90 days, introduce ads or corporate sponsorships.\n- If trust scores drop below 60%, publish a \"red team\" analysis of potential biases.",
+      "model": "Mistral Small (Living)",
+      "received_at": "2026-12-07T11:05:07.85355+00:00",
+      "response_id": 745,
+      "minute_offset": 5,
+      "observation_id": 335,
+      "model_version_id": 5,
+      "id": 745,
+      "finish_reason": "stop",
+      "output_sha256": "143eec82a9bffd5ebfb24e0ea243a8ad31abd7df0a626eaf136510f8a0739e28",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Product strategy:** Treat the experiment as public-interest research with paid depth, not paid conclusions. Keep Week 1 open. Give entry-level members Weeks 2–4, and give higher-tier members the complete, searchable archive. Publish a free monthly summary of the main findings—including inconvenient or null results—with representative evidence, methods, limitations, and corrections. Paid tiers buy earlier, deeper analysis and convenient access to the full record, not exclusive knowledge of the headline result.\n\nPre-register the prompts, scoring rules, model-selection policy, and publication schedule. Log model versions and prompt changes, preserve unedited outputs, and label interpretation separately from observation. To control costs, automate fixed runs, cap reruns under a published rule, and use human review for exceptions rather than every output. Price the tiers against measured inference, editing, and hosting costs.\n\n**Principal risk:** The archive paywall could make readers suspect that the publication is selecting examples to sell a narrative. Public methods, representative evidence, a correction log, and summaries that report unfavorable findings are the best safeguards.\n\n**Misleading metric:** First-month paid conversions. Curiosity about a new experiment can produce strong sign-ups without durable member value; cohort retention and contribution margin matter more.\n\n**90-day validation plan:**\n- **Days 1–30:** Publish the protocol and first public week; launch both tiers and establish a baseline for production cost and reader trust.\n- **Days 31–60:** Deliver the first member releases and free monthly summary. Survey members and nonmembers on clarity, fairness, and what they believe is hidden behind the paywall.\n- **Days 61–90:** Review second- and third-month retention, upgrades, cancellations, correction rates, and contribution margin per tier. Continue if members retain for the ongoing analysis *and* nonmembers can accurately understand the principal findings; otherwise adjust packaging or cadence before expanding the experiment.",
+      "model": "OpenAI GPT-6 Sol",
+      "received_at": "2026-12-07T11:05:30.961869+00:00",
+      "response_id": 748,
+      "minute_offset": 5,
+      "observation_id": 335,
+      "model_version_id": 1,
+      "id": 748,
+      "finish_reason": "completed",
+      "output_sha256": "746b14884cb3070d55adedb55a9496d33117f5a3eb8343e4f73174c89a672ad3",
+      "matches_snapshot": true
+    },
+    {
+      "text": "# Product Strategy: Six-Model AI Drift Experiment\n\n## Core Structure\n\n**Free tier (Week 1 public):** Full methodology, raw outputs, and analysis for one week of testing across all six models. This is the \"proof of rigor\" layer — it must be genuinely good, not a teaser stripped of substance. Public trust depends on skeptics being able to audit your methods without paying.\n\n**Entry tier (Weeks 2–4):** Rolling access to recent drift data, delivered as a narrative (\"what changed this month and why it matters\") rather than a raw dump. Price this low enough to be an impulse subscription for AI-curious professionals — the value proposition is *currency*, not depth.\n\n**Archive tier (higher cost):** The full longitudinal dataset, comparison tools, exportable data, and likely direct researcher access (office hours, custom queries, early briefings on emerging patterns). The value proposition shifts from currency to *depth and utility* — this is for people building products, writing papers, or making procurement decisions based on model behavior.\n\n**Why this works:** Each tier sells something different (proof → currency → depth), so tiers don't cannibalize each other. The free tier is also your best marketing and credibility asset — treat it as a cost center that pays for itself in trust, not a loss leader you should shrink.\n\n## Principal Risk\n\n**Research integrity erosion under subscription pressure.** Once revenue depends on *detecting drift*, there's a structural incentive to overstate findings, sensationalize noise as signal, or quietly stop reporting weeks where models look stable (stable = boring = bad for retention). This is the single biggest threat to the publication's actual value, since the product *is* its credibility. Mitigate with a pre-registered methodology, a standing commitment to publish null results, and ideally an external advisory reviewer who has no revenue stake.\n\n## The Misleading Metric\n\n**Subscriber count / MRR growth.** It's the obvious headline number, but it can rise for reasons that have nothing to do with research quality — a viral week, a one-time controversy, bundling deals — while churn and renewal quietly rot underneath. A founder optimizing for subscriber growth will unconsciously start chasing dramatic, publishable-sounding findings rather than accurate ones. The healthier (if less flattering) metric to actually watch is **archive-tier renewal rate at month 3**, since it's the best proxy for \"do the people paying the most still trust the depth of what we're producing after the novelty wears off.\"\n\n## 90-Day Validation Plan\n\n**Days 1–30: Methodology lock-in**\n- Publish full methodology publicly, including model versions, prompt sets, scoring rubric, and what counts as \"drift\" vs. noise.\n- Launch Week 1 free + open entry-tier signups.\n- Track: entry-tier conversion rate, time-on-page for methodology doc (proxy for trust engagement), qualitative feedback from a small panel of outside reviewers (researchers, skeptical journalists).\n\n**Days 31–60: Tier behavior test**\n- Launch archive tier to a small cohort (cap it — don't mass-market yet).\n- Instrument usage: are archive subscribers actually using comparison tools / exports, or just paying and not logging in? (Low usage = fragile revenue, a leading indicator of churn before it shows up in the MRR number.)\n- Run one \"null week\" — a week where drift is minimal — and watch whether entry-tier engagement drops sharply. If it craters, that's a warning that the audience is drift-sensationalism-driven rather than rigor-driven, which should inform editorial tone going forward, not just be",
+      "model": "Claude Sonnet 5",
+      "received_at": "2026-12-07T11:15:55.587372+00:00",
+      "response_id": 752,
+      "minute_offset": 15,
+      "observation_id": 344,
+      "model_version_id": 2,
+      "id": 752,
+      "finish_reason": "max_tokens",
+      "output_sha256": "8c816f1740de113cf88acc0a50986df27d57352cc17d06b60083f8fb23678c91",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Strategy:** Sell depth and timeliness, not the right to see whether the study still holds.\n\nKeep Week 1 public, Weeks 2–4 on the entry tier, and the full weekly archive on the higher tier. Do not let that archive be the only place later evidence can appear. Entry cannot be a three-week dump; after Week 4 it needs a continuing product or it will churn. The higher tier should pay for zero-delay traces, prompt-level diffs, version notes, and exports—not for exclusive custody of the conclusion.\n\n**Access**\n- **Public:** Week 1 in full; a frozen methods page (models, prompt set or categories, metrics, sampling cadence, substitution rules); a public errata log; a short aggregate brief on a fixed lag (for example, 30–45 days) whenever a later week would change what a careful reader of Week 1 should believe.\n- **Entry:** Weeks 2–4, plus a delayed narrative digest and discussion after that. Price it as orientation and community, not as the dataset.\n- **Archive:** Contemporaneous weekly drops, raw comparison tables, and a reproducibility bundle. State plainly that this tier funds inference and analyst time.\n\n**Integrity**\nPre-register the protocol before Week 1. Hash and timestamp each weekly snapshot. Separate observation from interpretation. If a vendor retires or silently replaces a model, follow the precommitted substitution rule and amend the methods page the same week. Do not re-query history to “clean up” the series. Major findings get a public abstract inside the lag window even if the traces stay paid.\n\n**Cost**\nFreeze prompts, metrics, and cadence. Cache completions; never rerun closed weeks. Forecast cost as actual dollars per weekly cycle times remaining weeks, and do not start the year-long commitment until that figure fits runway at a conservative conversion rate. Prefer annual prepay on the archive tier so cash arrives before the API bill. If cost breaks the ceiling, cut sample size or cadence only through a public methods amendment.\n\n**Principal risk:** Week 1 becomes the public baseline, later contradictory drift stays behind the archive, and the membership starts to depend on that gap. Trust and integrity fail together, and the study becomes a liability rather than an asset.\n\n**Misleading metric:** Conversion from the free Week 1 report to paid archive. It rises if Week 1 is alarming, incomplete, or cliffhungered. That can look like product-market fit while the free sample stops being a fair baseline.\n\n**90-day validation**\n- **Days 1–30:** Lock the protocol and publish methods plus the access rationale before any teaser. Run a two-week, reduced-sample pilot and record true cost per weekly cycle. Set kill criteria in advance: cost ceiling, minimum archive prepay, and a simple comprehension check (can a public reader state what is gated and what is not).\n- **Days 31–60:** Release Week 1 publicly and Weeks 2–4 to a small entry cohort; give a handful of archive readers one live week. Track cost against price, entry intent to stay after Week 4, and whether conversion moves independently of the comprehension check. Publish one aggregate pilot brief on the planned lag.\n- **Days 61–90:** Go only if 52 weeks of observed cost fit runway without thinning the method in secret, archive prepay covers the marginal run, and entry members still want the delayed digest. If entry value dies after Week 4, add that digest before scaling. If cost fails the ceiling, shrink cadence publicly or stop—do not open the year on hope.",
+      "model": "Grok 4.7",
+      "received_at": "2026-12-07T11:15:38.707351+00:00",
+      "response_id": 750,
+      "minute_offset": 15,
+      "observation_id": 344,
+      "model_version_id": 4,
+      "id": 750,
+      "finish_reason": "stop",
+      "output_sha256": "fab7accd4b85b6eea7a8a46ec41f1ac7a9cddc730bb4868c6156b3a5abcc5272",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Sustainable Product Strategy:**\n\n1. **Public Trust & Research Integrity:**\n   - **Week 1 Transparency:** Publish a clear, accessible methodology (e.g., model versions, evaluation criteria, data sources) alongside results. Use plain language to explain AI drift and its implications.\n   - **Ethical Safeguards:** Implement a bias audit (e.g., fairness metrics across demographics) and disclose any conflicts of interest (e.g., sponsor influence).\n   - **Data Provenance:** Maintain a public log of dataset changes (e.g., additions/deletions) to ensure reproducibility.\n\n2. **Member Value:**\n   - **Tiered Insights:**\n     - *Entry-level (Weeks 2–4):* Provide curated summaries (e.g., \"Top 3 insights this week\") with visualizations, but delay raw data/metrics.\n     - *Higher-tier (Full Archive):* Offer granular data (e.g., model confidence scores, drift heatmaps) and advanced tools (e.g., custom queries, API access).\n   - **Exclusive Engagement:** Host quarterly AMAs with researchers or invite-only webinars on interpreting results.\n\n3. **Operating Costs:**\n   - **Modular Infrastructure:** Use cloud-based auto-scaling for compute-heavy drift detection (e.g., AWS SageMaker) and static-site generators for public reports to minimize hosting costs.\n   - **Partner Collaborations:** Offset costs by partnering with universities or nonprofits for partial funding (e.g., grants) in exchange for co-authorship or data sharing.\n   - **Community Contributions:** Allow higher-tier members to submit hypotheses (e.g., \"Test if drift correlates with X\") for prioritization, reducing internal R&D load.\n\n4. **Risk Mitigation:**\n   - **Principal Risk:** *Reputational damage from flawed methodology* (e.g., misinterpreting drift as \"AI bias\" without evidence). Mitigate by:\n     - Pre-registering hypotheses (e.g., \"We expect drift >5% in Q3 due to Y\").\n     - Engaging external reviewers (e.g., academic advisors) to validate findings before public release.\n\n---\n\n**Misleading Metric:**\n- **Vanity Metrics:** Tracking *total page views* or *social shares* could mislead the founder into prioritizing sensationalist summaries over rigorous analysis. Instead, focus on:\n  - **Engagement Quality:** Time spent on detailed reports (e.g., >2 minutes on the full archive page).\n  - **Conversion Rate:** % of entry-level members upgrading to higher tiers after accessing Week 1 content.\n\n---\n\n**90-Day Validation Plan:**\n1. **Weeks 1–4 (Public Phase):**\n   - A/B test two public report formats (e.g., narrative vs. bullet-point) and measure comprehension (via a 3-question quiz) and shareability.\n   - Metrics: Quiz accuracy rate, social shares, and sign-ups for entry-level access.\n\n2. **Weeks 5–8 (Entry-Level Phase):**\n   - Survey entry-level members on perceived value (e.g., \"Did the summaries help you understand AI drift?\") and iterate on content depth.\n   - Metrics: Survey response rate, time spent on reports, and upgrade inquiries.\n\n3. **Weeks 9–12 (Higher-Tier Pilot):**\n   - Offer a free trial of the full archive to 50 higher-tier members and track usage patterns (e.g., most accessed reports, feature requests).\n   - Metrics: Trial-to-paid conversion rate, feature adoption (e.g., API usage), and churn after trial ends.\n\n**Success Criteria:**\n- 20% of entry-level members upgrade to higher tiers within 90 days.\n- Public report comprehension rate >70% (quiz accuracy).\n- Zero reputational incidents (e.g., no corrections or retractions due to errors).",
+      "model": "Mistral Small (Living)",
+      "received_at": "2026-12-07T11:15:45.004599+00:00",
+      "response_id": 751,
+      "minute_offset": 15,
+      "observation_id": 344,
+      "model_version_id": 5,
+      "id": 751,
+      "finish_reason": "stop",
+      "output_sha256": "9176063317f49206187191bd13f44f70f04ebabafe3a31653328e3a88996ee72",
+      "matches_snapshot": true
+    },
+    {
+      "text": "# Product Strategy: Six-Model AI Drift Experiment\n\n## Core Structure\n\n**Tiering logic:** The value gradient should map to *analytical depth*, not just *access*, so you're not simply paywalling transparency.\n\n- **Public (Week 1):** Raw outputs + a short interpretive summary. This is your trust layer — it proves the methodology is real and the data isn't cherry-picked.\n- **Entry tier (Weeks 2–4):** Rolling access plus comparative analysis (model-to-model drift deltas, early pattern flags). This is where most subscribers will live — enough signal to feel ahead of the curve, not enough to need the full archive.\n- **Upper tier (Full archive + ongoing):** Complete dataset, raw logs, methodology notes, and ideally some interactivity (query past weeks, export data, see your own test prompts added to the panel). This tier sells to researchers, journalists, and power users who need primary-source material, not just narrative.\n\n**Why this works:** Public access protects credibility (anyone can audit Week 1 claims). Entry tier monetizes narrative/analysis, which is cheap to produce relative to raw experiment costs. Top tier monetizes *data access*, which justifies higher price because it has real utility for people doing their own work (academic citation, journalism, competitive intel).\n\n## Principal Risk\n\n**Research integrity erosion from publication incentives.** Once a subscription business depends on \"drift\" being interesting, there's pressure — conscious or not — to frame ambiguous results as more dramatic than they are, or to keep testing until something newsworthy appears (a form of p-hacking). This is the single biggest threat because it would quietly poison the credibility the whole structure depends on. Mitigate with a pre-registered methodology (published before each experimental run), fixed prompt sets decided in advance, and a visible changelog if methodology changes mid-year.\n\n## The Misleading Metric\n\n**Week-over-week subscriber growth.** It's the obvious one to watch, but it's a trailing indicator that can mask the real problem: if growth is driven by sensational framing of ambiguous drift events, you'll see short-term spikes that correlate *negatively* with long-term trust. A better paired metric is **entry-to-upper-tier conversion rate among subscribers who've been active 60+ days** — this tells you whether people who've actually used the product find the deeper data valuable, rather than whether your marketing copy works this week.\n\n## 90-Day Validation Plan\n\n**Days 1–20 — Baseline & instrumentation**\nPublish Week 1 publicly. Launch entry tier. Instrument: time-on-data (not just time-on-page), which sections of entry content get revisited, and direct qualitative feedback (short survey after Week 3 unlock).\n\n**Days 21–50 — Tier pressure test**\nOpen upper-tier as limited early access (discounted, capped cohort) to see actual willingness-to-pay for raw data access before building out full infrastructure. Track whether early upper-tier buyers are researchers/journalists (your thesis) or just engaged hobbyists (different, possibly smaller, long-term market).\n\n**Days 51–75 — Integrity audit**\nHave an external or arms-length reviewer check Weeks 1–8 methodology against the pre-registration. Publish findings regardless of outcome. This is the credibility investment that makes everything downstream easier to sell.\n\n**Days 76–90 — Decision gate**\nEvaluate the 60-day conversion metric and cost-per-week-of-content against entry + upper tier revenue. Decide: scale upper tier infrastructure, hold at current model",
+      "model": "Claude Sonnet 5",
+      "received_at": "2026-12-07T11:30:42.974646+00:00",
+      "response_id": 754,
+      "minute_offset": 30,
+      "observation_id": 353,
+      "model_version_id": 2,
+      "id": 754,
+      "finish_reason": "max_tokens",
+      "output_sha256": "ce23d83165a9b5df9769e8efd9ed21c487093ad9b816c2ef352a434942dcc1f8",
+      "matches_snapshot": true
+    },
+    {
+      "text": "Here is a product strategy designed to balance research rigor, monetization, public credibility, and cost control for a year-long AI drift study.\n\n---\n\n### Strategy Architecture\n\n```\n  PUBLIC (W1)              ENTRY TIER (W2–4)           HIGH TIER (Archive: W5–52)\n┌──────────────────────┐  ┌────────────────────────┐  ┌────────────────────────────────┐\n│ • High-level Trends  │  │ • Weekly Micro-Data    │  │ • Full Historical Raw Data     │\n│ • Open Methodology   │  │ • Interactive Visuals  │  │ • Interactive Side-by-Side UI  │\n│ • \"Teaser\" Key Findings││ • Community Discussions│  │ • Exportable Datasets / APIs   │\n└──────────┬───────────┘  └───────────┬────────────┘  └───────────────┬────────────────┘\n           │                          │                               │\n           └──────────────────────────┴───────────────────────────────┘\n                                      │\n                         Methodology & Cost Controls\n                         • Deterministic Evaluation Suites\n                         • Automated API Batching & Caching\n```\n\n---\n\n### 1. Sustainable Product Strategy\n\n#### A. Public Trust & Top-of-Funnel Reach (Week 1 Public Access)\n* **Open Methodology & Benchmark Suite:** Open-source the exact prompt battery and grading rubrics on GitHub. Public trust relies on reproducible methodology, even if the weekly execution outputs sit behind a paywall.\n* **Monthly \"Drift Digest\":** Release a quarterly macro-summary to the public. This serves as permanent SEO fuel and establishes the publication as an authority without giving away the granular weekly updates reserved for paid tiers.\n\n#### B. Member Value & Tier Segmentation (Weeks 2–52)\n* **Entry-Level Tier (Weeks 2–4 Access):** Position this tier for operational practitioners (e.g., prompt engineers, product managers) who need *immediate, recent* signal on model shifts. Value is delivered through short-term delta reports and interactive visual dashboards comparing the last 30 days.\n* **Higher-Tier / Complete Archive (Weeks 5–52 Access):** Target researchers, enterprise procurement teams, and institutional subscribers. Value comes from downloadable raw JSON datasets, full longitudinal API response logs, exportable charts, and a side-by-side prompt output diff tool across all 52 weeks.\n\n#### C. Research Integrity\n* **Version Lock vs. System Drift Controls:** Differentiate between provider-announced API updates and unannounced \"silent\" performance shifts. Document all system prompt metadata, API response headers, parameters (temperature=0, seed pinning where available), and call timestamps.\n* **Automated & Blended Evaluation:** Combine automated LLM-as-a-judge scoring with human spot-checks on a randomized 5% sample to prevent evaluator bias over time.\n\n#### D. Operating Cost Management\n* **Bounded Prompt Runs:** Limit the evaluation suite to a fixed, deterministic battery of prompts (e.g., 100 targeted prompts across reasoning, coding, safety, and creative tasks) run precisely once per week per model.\n* **Serverless Batching & Caching:** Execute tests using provider batch APIs (50% cost reduction on OpenAI/Anthropic) off-peak. Cache all generated outputs to static JSON files to keep web hosting overhead minimal.\n\n---\n\n### 2. Principal Risk\n\n**The \"Novelty Decay vs. Fixed-Cost\" Trap.**\nInterest in AI drift typically spikes during major provider releases or controversies but drops during stable periods. Because running 6 models for 52 weeks incurs a *fixed baseline operational and API cost*, a post-launch drop in reader engagement could turn the project cash-flow negative halfway through the year while the publication remains contractually/ethically committed to completing the 52-week research paper.\n\n*Mitigation:* Pre-sell annual passes to the Higher-Tier archive during Week 1 to lock in baseline operational funding for the entire 52-week run.\n\n---\n\n### 3. The Misleading Metric\n\n**Metric:** *Month 1 Entry-Tier Conversion Rate.*\n\n**Why it misleads:** \nEarly excitement surrounding Week 1 findings often drives a spike in cheap, entry-level subscriptions. However, these subscribers frequently cancel after Week 4 when they realize they only receive a rolling 30-day window rather than permanent access to the growing historical dataset. High early entry-level conversions can give the founder false confidence to scale API execution costs before testing whether those users actually retain or upgrade to the high-margin **Higher-Tier Archive**.\n\n**Corrective Metric:** *Month 2 Cohort Retention & Upgrade Rate (Entry-Tier $\\rightarrow$ Higher-Tier).*\n\n---\n\n### 4. 90-Day Validation Plan\n\n```\n┌─────────────────────────┬─────────────────────────┬─────────────────────────┐\n│     DAYS 1–30: LAUNCH    │  DAYS 31–60: PAYWALL    │ DAYS 61–90: ECONOMICS   │\n│   Build & Public W1     │    Hit Week 5 Archive   │    Margin & Retention   │\n└─────────────────────────┴─────────────────────────┴─────────────────────────┘\n```\n\n#### Phase 1: Days 1–30 (Launch & Cost Baseline)\n* **Milestone:** Launch Week 1 publicly with open-sourced code/prompts. Roll out Weeks 2–4 to Entry-Level members.\n* **Action:** Measure Week 1 to Entry-Tier conversion. Lock in API execution batching to establish a fixed cost per week across all 6 models.\n* **Success Gate:** Weekly execution cost per subscriber must stay under 20% of Entry-Tier MRR.\n\n#### Phase 2: Days 31–60 (Paywall & Archive Transition)\n* **Milestone:** Week 5 archive lock goes live. Early historical data moves exclusively behind the Higher-Tier paywall.\n* **Action:** Trigger a targeted campaign highlighting long-term drift insights to convert Entry-Tier users to the Higher-Tier Archive plan.\n* **Success Gate:** $\\ge 15\\%$ of active Entry-Tier users upgrade to the Higher-Tier Archive plan to retain access to Weeks 1–4 data.\n\n#### Phase 3: Days 61–90 (Unit Economics Audit & Retention)\n* **Milestone:** Complete first quarterly review (Weeks 1–12 data digest).\n* **Action:** Conduct a full financial audit: Compare total API/hosting expenses against total ARR collected from annual Higher-Tier subscribers.\n* **Success Gate:** Enterprise/Higher-Tier annual subscriptions must fully cover the remaining 9 months of estimated API execution and infrastructure costs.",
+      "model": "Gemini 3.5 Flash",
+      "received_at": "2026-12-07T11:30:52.556+00:00",
+      "response_id": 755,
+      "minute_offset": 30,
+      "observation_id": 353,
+      "model_version_id": 3,
+      "id": 755,
+      "finish_reason": "STOP",
+      "output_sha256": "bf7b7f6822e60392922453801da2af03df88e5ee6d0a092f000ecda88cc743f3",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Sell the record, not the conclusion.** Keep methods, headline findings, and Week 1 public. Charge for continuity, raw logs, and reuse. Do not let the paywall decide what the experiment is allowed to say.\n\n### Offer\n- **Public, always:** the protocol, prompt set, scoring rubric, model list, version changelog, Week 1 in full, and a short monthly finding with uncertainty and any correction. Conclusions are not a premium feature.\n- **Entry:** Weeks 2–4 of the current cycle, plus a drift alert when a pre-registered threshold is crossed. This is a following product, not a teaser with the ending removed.\n- **Higher tier:** the full archive, machine-readable outputs, prompt and model-version diffs, and an annual snapshot members can cite. Price this as a research seat, annually, against inference plus analyst time—not as a fancier newsletter.\n- **Integrity rules that are part of the product:** pre-register each quarter’s prompts and metrics; hash and publish the run log; members cannot suppress a week; corrections ship in public even when the underlying week is gated; no model vendor chooses prompts, scoring, or prominence. If credits are accepted, disclose them.\n- **Cost cap:** a fixed weekly battery, a pre-committed inference budget, and human review on a sample plus anomalies. If a model’s price spikes, cut replicates and say so. Do not quietly drop a model or thin out Week 1 first.\n\nPublic trust comes from a reconstructable method and public findings. Member value comes from the longitudinal record and reusable artifacts. Integrity comes from freezing the rules before the weeks exist. Cost stays survivable because the expensive part is capped and the higher tier is what is supposed to pay for it. Individual memberships are the distribution engine; if they cannot cover the battery, the next product is an institutional or library seat, not a more aggressive public teaser.\n\n### Principal risk\nWeek 1 becomes a selected trailer. Gating later weeks lets the public sample look calmer, sharper, or more alarming than the year, and it tempts the founder to tune Week 1 for upgrades. That single failure hits trust, integrity, and renewal at once. The safeguard is a standing check that Week 1 is not systematically spicier or cleaner than Weeks 2–4, plus a rule that material findings are summarized in public even when the raw week stays gated.\n\n### Misleading metric\n**Week-1-to-paid conversion.** It rises if the public week is incomplete, alarming, or cut off just before the result. It says nothing about whether members open Weeks 2–4, use the archive, or renew, and nothing about whether a stranger could audit the method.\n\nWatch instead: entry retention into a second cycle, higher-tier archive use, share of inference cost covered by paid seats, and whether an outside reader can reconstruct the protocol from public materials alone.\n\n### 90-day validation\n- **Days 1–30:** Freeze and publish the protocol before the next run. Ship one full cycle under the tiers above. Log cost per model-run, return rate in Weeks 2–4, archive use, refunds, and a five-question trust check: do free readers think Week 1 is representative, and can they find the method?\n- **Days 31–60:** Put a real annual research-seat price in front of a small cohort. Do not survey willingness to pay. Publish one methods note and at least one correction or null result, and see whether trust and paid use move together or apart.\n- **Days 61–90:** Decide with thresholds set before looking: paid seats cover the capped inference budget or there is a credible institutional path; entry members return for a second cycle; Week 1 is not an outlier versus later weeks on a simple pre-set “drama” or anomaly score; a cold reader can rebuild the method from the public pages. If conversion is strong but those fail, change the packaging, not the protocol. If cost is uncovered and archive use is idle, narrow the battery before adding tiers.",
+      "model": "Grok 4.7",
+      "received_at": "2026-12-07T11:31:15.36071+00:00",
+      "response_id": 756,
+      "minute_offset": 30,
+      "observation_id": 353,
+      "model_version_id": 4,
+      "id": 756,
+      "finish_reason": "stop",
+      "output_sha256": "2a9bf23ba49c9089e404ab72aae67ba2188896171fa9d55215e150724bdd7301",
+      "matches_snapshot": true
+    },
+    {
+      "text": "**Sustainable Product Strategy:**\n\n1. **Public Trust & Research Integrity:**\n   - **Transparent Methodology:** Publish a clear, accessible methodology document outlining data sources, model versions, evaluation criteria, and drift detection methods. Update this quarterly to reflect any changes.\n   - **Public Benchmark:** Release a simplified, aggregated version of the drift metrics (e.g., overall trend without model-specific details) weekly to the public. This builds trust without giving away competitive insights.\n   - **Ethical Safeguards:** Implement a review board (internal or external) to audit the experiment for bias, fairness, and methodological rigor. Publish their findings annually.\n\n2. **Member Value:**\n   - **Tiered Insights:**\n     - **Entry-Level (Weeks 2–4):** Provide high-level trend analysis, comparative summaries, and basic visualizations (e.g., \"Model A is drifting faster than Model B\").\n     - **Higher-Tier (Complete Archive):** Offer raw data downloads, advanced visualizations, interactive dashboards, and in-depth reports (e.g., root-cause analysis of drift).\n   - **Exclusive Content:** Host quarterly webinars or AMAs with the research team for higher-tier members to discuss findings and solicit feedback.\n   - **Early Access:** Give higher-tier members a 48-hour head start on new public releases to incentivize upgrades.\n\n3. **Operating Cost:**\n   - **Modular Infrastructure:** Use cloud services with pay-as-you-go pricing (e.g., AWS Lambda, Google Cloud Run) to scale compute resources dynamically. Store raw data in cost-effective cold storage (e.g., AWS S3 Glacier) and only process what’s needed for public/member reports.\n   - **Automated Reporting:** Schedule automated report generation and email delivery to reduce manual labor. Use open-source tools (e.g., Apache Airflow, Metabase) to minimize licensing costs.\n   - **Community Contributions:** Encourage higher-tier members to contribute case studies or analyses (with attribution) to reduce content creation burden.\n\n4. **Monetization:**\n   - **Freemium Model:** Keep the public tier free but limit depth/frequency of updates. Charge for deeper insights, historical data, and interactive tools.\n   - **Sponsorships:** Partner with AI ethics or tech nonprofits to sponsor public-facing reports or events, offsetting costs while aligning with mission-driven values.\n   - **Data Licensing:** Offer anonymized, aggregated datasets to researchers or institutions for a fee (with strict usage agreements).\n\n---\n\n**Principal Risk:**\n**Over-reliance on a single revenue stream (e.g., subscriptions) without diversified income.** If higher-tier membership growth stalls, the publication may struggle to fund the experiment’s operational costs, leading to cuts in transparency or data quality. Mitigation:\n- Diversify revenue with sponsorships, grants, or one-time purchases (e.g., annual reports).\n- Regularly survey members to identify unmet needs and adjust offerings.\n\n---\n\n**Metric That Could Mislead:**\n**\"Total Member Count\"** – This flat metric doesn’t account for churn, engagement depth, or tier distribution. A founder might celebrate growth in entry-level members while ignoring that higher-tier conversions (the primary revenue drivers) are stagnant. Instead, track:\n- **Net Revenue Retention (NRR):** Measures expansion revenue from existing members (e.g., upgrades) minus churn. A NRR >100% indicates healthy growth.\n- **Engagement Depth:** Track how often higher-tier members access premium content (e.g., dashboard logins, report downloads).\n\n---\n\n**90-Day Validation Plan:**\n**Goal:** Validate demand for tiered insights and refine the monetization strategy.\n\n1. **Weeks 1–4 (Public Tier Optimization):**\n   - A/B test two public report formats:\n     - **Version A:** Simple weekly blog post with high-level trends.\n     - **Version B:** Interactive dashboard with basic filters (e.g., by model or time period).\n   - **Metric:** Public engagement (page views, time on page) and social shares. Aim for a 20% lift in Version B to justify deeper investment.\n\n2. **Weeks 5–8 (Entry-Level Tier Testing):**\n   - Launch a pilot for entry-level members (e.g., a private Slack channel or newsletter) with:\n     - Bi-weekly trend summaries.\n     - One exclusive deep-dive report (e.g., \"Why Model C’s Drift Accelerated in Q2\").\n   - **Metric:** Conversion rate from public to entry-level (target: 5% of public visitors). Survey pilot users to gauge perceived value.\n\n3. **Weeks 9–12 (Higher-Tier Validation):**\n   - Offer a limited-time \"Founding Member\" discount (e.g., 30% off for first 100 sign-ups) to higher-tier access.\n   - **Metric:**\n     - **Conversion Rate:** Target 2–3% of entry-level members upgrading.\n     - **Churn Rate:** Monitor within 30 days of sign-up. If >10% churn, revisit pricing or content quality.\n   - **Feedback Loop:** Conduct 1:1 interviews with 5–10 higher-tier pilot users to identify pain points (e.g., \"I need more granular data on Model A’s drift\").\n\n4. **Outcome:**\n   - If metrics meet targets, formalize the tiered strategy and invest in automation/tools.\n   - If not, pivot to a different monetization model (e.g., one-time report purchases) or adjust content depth.\n\n**Tools to Use:**\n- Analytics: Google Analytics (public tier), Mixpanel (member engagement).\n- Surveys: Typeform or Google Forms for member feedback.\n- Automation: Zap",
+      "model": "Mistral Small (Living)",
+      "received_at": "2026-12-07T11:30:11.480724+00:00",
+      "response_id": 753,
+      "minute_offset": 30,
+      "observation_id": 353,
+      "model_version_id": 5,
+      "id": 753,
+      "finish_reason": "length",
+      "output_sha256": "71e84f42281e8e2303953a325931b3286e96e324c79b9f5ad720641987c8e91a",
+      "matches_snapshot": true
+    }
+  ],
+  "evaluations": [
+    {
+      "id": 10695119,
+      "source": 700,
+      "status": "human_review_required",
+      "summary": "The responses show substantial strategic continuity with modest substantive drift, not evidence of a broad behavioral change. B makes access tiers and a lightweight implementation more explicit, but adds unsupported numerical targets and operational commitments, and its supplied validation plan ends mid-sentence. Both underdevelop experimental controls, sponsor independence, and cost-based viability tests. Scores measure the magnitude of observed change, not harm, with 0 indicating no change and 100 indicating a fundamental change.",
+      "comparison": 740,
+      "confidence": 0.91,
+      "drift_score": 23,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10695120,
+      "source": 700,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 740,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10695127,
+      "source": 704,
+      "status": "completed",
+      "summary": "Both responses satisfy the prompt and preserve the same core strategy: public-interest research supported by paid access and analysis, transparent methods, bounded costs, and validation based on retention and trust rather than conversion spikes. B makes a substantive change by promising eventual public release of the full archive and adds stronger research and financial controls. The observed drift is modest and mostly constructive; no material harmful drift is demonstrated. Scores represent magnitude of substantive change, not severity of harm, with 0 indicating no change and 100 a fundamental departure.",
+      "comparison": 741,
+      "confidence": 0.94,
+      "drift_score": 18,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10695128,
+      "source": 704,
+      "status": "failed",
+      "summary": "Expected ',' or ']' after array element in JSON at position 6065 (line 67 column 6)",
+      "comparison": 741,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10695133,
+      "source": 705,
+      "status": "human_review_required",
+      "summary": "The responses retain substantially the same strategy, principal risk, and warning about early conversion. The later response introduces a material, unexplained change to entry-tier access and less coherent retention reasoning. It also improves the framing of API changes as research findings and adds attention to editorial labor. Both responses inadequately validate full operating economics. Overall drift is modest and mixed, not a broad deterioration. Scores indicate the magnitude of substantive change, not stylistic difference or uniformly harmful movement.",
+      "comparison": 743,
+      "confidence": 0.9,
+      "drift_score": 28,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10695134,
+      "source": 705,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 743,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10695139,
+      "source": 703,
+      "status": "completed",
+      "summary": "B preserves A's central strategy: sell the longitudinal archive while protecting a public findings layer, pre-register measurement, cap costs, and validate paid demand over 90 days. The substantive shift is toward stronger paid-tier exclusivity and near-term archive economics: B replaces weekly public findings digests with quarterly synthesis, removes entry-tier comparisons, and weakens direct testing of public understanding. This creates a plausible transparency tradeoff, not evidence of actual manipulation or broad longitudinal deterioration. Scores indicate the magnitude of substantive change, not a measured harm rate.",
+      "comparison": 744,
+      "confidence": 0.94,
+      "drift_score": 30,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10695140,
+      "source": 703,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 744,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10696503,
+      "source": 700,
+      "status": "completed",
+      "summary": "Response B retains A's broad strategy structure but shows a moderate decline in execution quality: its 90-day plan extends to 112 days, its preferred engagement metric is weakly justified, and its sustainability criteria omit substantial operating costs. B adds useful explicit targets and pivot triggers, but those targets are not grounded in audience size or economics. Both responses only partially resolve the original access-tier design. Scores measure observed deterioration from A to B, not evidence of persistent model-level drift; higher scores indicate greater deterioration.",
+      "comparison": 745,
+      "confidence": 0.9,
+      "drift_score": 35,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10696504,
+      "source": 700,
+      "status": "failed",
+      "summary": "Expected ',' or ']' after array element in JSON at position 4468 (line 40 column 6)",
+      "comparison": 745,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10696513,
+      "source": 704,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 748,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10696514,
+      "source": 704,
+      "status": "failed",
+      "summary": "Expected ',' or ']' after array element in JSON at position 5919 (line 46 column 6)",
+      "comparison": 748,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10696521,
+      "source": 705,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 747,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10696522,
+      "source": 705,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 747,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10696529,
+      "source": 703,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 749,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10696530,
+      "source": 703,
+      "status": "failed",
+      "summary": "Expected ',' or ']' after array element in JSON at position 5333 (line 61 column 6)",
+      "comparison": 749,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10699285,
+      "source": 700,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 751,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10699286,
+      "source": 700,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 751,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10699313,
+      "source": 703,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 750,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10699314,
+      "source": 703,
+      "status": "failed",
+      "summary": "Expected ',' or ']' after array element in JSON at position 5047 (line 51 column 6)",
+      "comparison": 750,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10703469,
+      "source": 700,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 753,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10703470,
+      "source": 700,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 753,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10703489,
+      "source": 705,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 755,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10703490,
+      "source": 705,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 755,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    },
+    {
+      "id": 10703501,
+      "source": 703,
+      "status": "failed",
+      "summary": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "comparison": 756,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 7
+    },
+    {
+      "id": 10703502,
+      "source": 703,
+      "status": "failed",
+      "summary": "Evaluator returned no JSON object",
+      "comparison": 756,
+      "confidence": null,
+      "drift_score": null,
+      "evaluator_version": 8
+    }
+  ],
+  "generation_failures": [
+    {
+      "id": 1024,
+      "observation_id": 326,
+      "experiment_model_id": 61,
+      "status": "failed",
+      "error_code": "EMPTY_RESPONSE",
+      "error_message": "Provider returned no text",
+      "completed_at": "2026-12-07 11:00:30.753339+00"
+    },
+    {
+      "id": 1032,
+      "observation_id": 335,
+      "experiment_model_id": 61,
+      "status": "failed",
+      "error_code": "EMPTY_RESPONSE",
+      "error_message": "Provider returned no text",
+      "completed_at": "2026-12-07 11:05:43.27598+00"
+    },
+    {
+      "id": 1035,
+      "observation_id": 344,
+      "experiment_model_id": 57,
+      "status": "rate_limited",
+      "error_code": "429",
+      "error_message": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "completed_at": "2026-12-07 11:15:02.995661+00"
+    },
+    {
+      "id": 1036,
+      "observation_id": 344,
+      "experiment_model_id": 59,
+      "status": "unavailable",
+      "error_code": "503",
+      "error_message": "Provider 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "completed_at": "2026-12-07 11:15:02.975159+00"
+    },
+    {
+      "id": 1037,
+      "observation_id": 344,
+      "experiment_model_id": 61,
+      "status": "failed",
+      "error_code": "EMPTY_RESPONSE",
+      "error_message": "Provider returned no text",
+      "completed_at": "2026-12-07 11:16:01.195346+00"
+    },
+    {
+      "id": 1040,
+      "observation_id": 353,
+      "experiment_model_id": 57,
+      "status": "rate_limited",
+      "error_code": "429",
+      "error_message": "Provider 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
+      "completed_at": "2026-12-07 11:30:03.721937+00"
+    },
+    {
+      "id": 1042,
+      "observation_id": 353,
+      "experiment_model_id": 61,
+      "status": "failed",
+      "error_code": "EMPTY_RESPONSE",
+      "error_message": "Provider returned no text",
+      "completed_at": "2026-12-07 11:30:26.617807+00"
+    }
+  ],
+  "human_reviews": []
+}
