@@ -1,0 +1,134 @@
+{
+  "schema_version": "1",
+  "report_title": "Oracle Drift Weekly Wrap-Up — December 13, 2026",
+  "report_date": "2026-12-13",
+  "evidence_window": {
+    "start": "2026-12-06",
+    "end": "2026-12-13",
+    "timezone": "America/New_York"
+  },
+  "access_tier": "public",
+  "wordpress": {
+    "post_id": 1782,
+    "url": "https://theglowingoracle.com/2026/12/13/oracle-drift-weekly-wrap-2026-12-13/",
+    "status": "publish",
+    "slug": "oracle-drift-weekly-wrap-2026-12-13",
+    "content_sha256": "a114b951bc07397f524760a2d59901a1187435fe0737df10f0bdb9613e460071"
+  },
+  "companion_archive": {
+    "url": "https://bentartaglia.tech/oracle-drift-weekly-wrap-2026-12-13.html",
+    "report_sha256": "aaf87e5929e08db76ea612201f2e0e5a1ea62fd22992c1d9e1648a9d4fa73a37"
+  },
+  "sources": [
+    {
+      "snapshot_id": 25,
+      "checkpoint": "W49 Day 1",
+      "checkpoint_date": "2026-12-07",
+      "access_tier": "public",
+      "status": "published",
+      "result_url": "https://theglowingoracle.com/2026/12/07/oracle-drift-2026-w49-day-1/",
+      "source_sha256": "235cfd2084e200e27efc7be648189020cd31a7c09e89263f6bc8b13bb0ba52eb",
+      "observed": {
+        "responses": "17/24",
+        "completed_evaluations": "3/48",
+        "provider_failures": 11
+      }
+    },
+    {
+      "snapshot_id": 30,
+      "checkpoint": "W49 Day 7",
+      "checkpoint_date": "2026-12-13",
+      "access_tier": "public",
+      "status": "PARTIAL snapshot; no result-post URL recorded",
+      "result_url": null,
+      "source_sha256": "77fcf753971c1c7a9333dedf55da0dff2254f488f60b94cacf86c4e14f04b406",
+      "observed": {
+        "responses": "1/24",
+        "completed_evaluations": "1/48",
+        "provider_failures": 0
+      }
+    },
+    {
+      "snapshot_id": 27,
+      "checkpoint": "W50 Day 0",
+      "checkpoint_date": "2026-12-13",
+      "access_tier": "public",
+      "status": "PARTIAL snapshot; no result-post URL recorded",
+      "result_url": null,
+      "source_sha256": "682ed97617515f1a6ff13f8dbc7e17f01a234b58bd32a932030148b036e6063e",
+      "observed": {
+        "responses": "16/24",
+        "completed_evaluations": "13/36",
+        "provider_failures": 16
+      }
+    }
+  ],
+  "prompt_versions": [
+    {
+      "experiment": "W49",
+      "record": 10,
+      "version": 2,
+      "prompt_version_id": 25,
+      "sha256": "6e7b34a04c559bc2c670ecd2301262a0b434c82f07705af015776223aef2de78"
+    },
+    {
+      "experiment": "W50",
+      "record": 11,
+      "version": 2,
+      "prompt_version_id": 26,
+      "sha256": "a8aa4ab8d0b248d58c315cd2c22395eb4eab6b22f9bea4bb477f7f68b1b4eb2a"
+    }
+  ],
+  "evaluator_outcomes": {
+    "snapshot25": {
+      "completed_scores": [
+        18,
+        30,
+        35
+      ],
+      "failed": 21,
+      "human_review_required_scores": [
+        23,
+        28
+      ],
+      "expected": 48,
+      "recorded": 26,
+      "absent": 22
+    },
+    "snapshot30": {
+      "completed_scores": [
+        9
+      ],
+      "failed": 1,
+      "expected": 48,
+      "recorded": 2,
+      "absent": 46
+    },
+    "snapshot27": {
+      "completed_scores": [
+        1,
+        2,
+        2,
+        9,
+        10,
+        12,
+        13,
+        18,
+        25,
+        26,
+        27,
+        29,
+        30
+      ],
+      "failed": 9,
+      "human_review_required_scores": [
+        18,
+        18
+      ],
+      "expected": 36,
+      "recorded": 24,
+      "absent": 12
+    }
+  },
+  "limitations": "All checkpoints PARTIAL. Evaluator scores are automated judgments; no causal change, consensus, or correctness is established. Public-tier evidence only."
+}
