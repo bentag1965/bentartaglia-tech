@@ -13,35 +13,43 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Verify production hub and existing assets
+      - name: Verify branded DNS, TLS, redirect, query preservation and page
         run: |
           python3 - <<'PY'
-          import pathlib, hashlib, urllib.request, urllib.parse, time, re, socket
-          base='https://bentartaglia.tech/'
-          def fetch(p):
-              with urllib.request.urlopen(urllib.request.Request(base+p,headers={'User-Agent':'BenTartaglia-Career-Hub-Acceptance/1.0','Accept-Encoding':'identity','Cache-Control':'no-cache'}),timeout=12) as r:
-                  assert r.status==200 and urllib.parse.urlparse(r.url).hostname=='bentartaglia.tech'
-                  return r.read(),r.headers
-          def equivalent(p,b):
-              expected=pathlib.Path(p).read_bytes()
-              if b==expected: return True
-              if not p.endswith('.html'): return False
-              matches=list(re.finditer(rb'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"]+"[^>]*data-cf-beacon=[\x27"][^>]*></script>\n?',b))
-              return len(matches)==1 and b[:matches[0].start()]+b[matches[0].end():]==expected
+          import pathlib, hashlib, urllib.request, urllib.error, urllib.parse, time, ssl, socket
+          host='links.bentartaglia.tech'
+          target='https://bentartaglia.tech/career-hub.html'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          query='utm_source=acceptance_test&utm_medium=qr&utm_campaign=career_hub'
+          def redirect(url):
+              try:
+                  with opener.open(url,timeout=12) as r: return r.status,r.headers.get('Location')
+              except urllib.error.HTTPError as e: return e.code,e.headers.get('Location')
           for i in range(16):
               try:
-                  b,h=fetch('career-hub.html')
-                  if equivalent('career-hub.html',b): break
-              except Exception as e: print('WAIT_DEPLOY',i,str(e),flush=True)
-              time.sleep(7)
-          else: raise SystemExit('PRODUCTION_HUB_NOT_VERIFIED')
-          files=['career-hub.html','index.html','professional.html','resume.html','cv.html','executive-impact.html','case-studies.html','lab.html','research.html','writing.html','about.html','styles.css','analytics-events.js','Ben_Tartaglia_Resume_2026-10_Updated.pdf','Ben_Tartaglia_CV.pdf','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf']
-          for p in files:
-              b,h=fetch(p)
-              assert equivalent(p,b),p+' content differs beyond approved analytics insertion'
-              if p.endswith('.pdf'): assert b.startswith(b'%PDF-') and 'application/pdf' in h.get('Content-Type','')
-              print('PASS',p,len(b),hashlib.sha256(b).hexdigest(),flush=True)
-          print('BT_PRODUCTION_CANONICAL_16_PASS',flush=True)
-          try: print('LINKS_DNS_OBSERVED',socket.getaddrinfo('links.bentartaglia.tech',443)[0][4][0])
-          except socket.gaierror: print('LINKS_DNS_NOT_RESOLVING')
+                  ips=socket.getaddrinfo(host,443)
+                  with socket.create_connection((host,443),timeout=12) as conn:
+                      with ssl.create_default_context().wrap_socket(conn,server_hostname=host) as tls:
+                          assert tls.getpeercert()
+                          print('PASS DNS_AND_TRUSTED_TLS',tls.version(),flush=True)
+                  code,loc=redirect('https://'+host+'/?'+query)
+                  print('REDIRECT',code,loc,flush=True)
+                  assert code==302 and loc==target+'?'+query, 'unexpected redirect or lost query'
+                  break
+              except Exception as e: print('WAIT_BRANDED',i,str(e),flush=True);time.sleep(7)
+          else: raise SystemExit('BRANDED_REDIRECT_NOT_VERIFIED')
+          for url in ['https://'+host+'/', 'http://'+host+'/', 'https://'+host+'/?'+query]:
+              with urllib.request.urlopen(url,timeout=15) as r:
+                  body=r.read(); final=urllib.parse.urlparse(r.url)
+                  assert r.status==200 and final.hostname=='bentartaglia.tech' and final.path in ['/career-hub','/career-hub.html']
+                  assert b'Ben Tartaglia | Career Hub' in body and b'Ben_Tartaglia_CV.pdf' in body
+                  if '?' in url: assert final.query==query,'missing query on final page'
+                  print('PASS',url,'=>',r.url,flush=True)
+          for p in ['Ben_Tartaglia_Resume_2026-10_Updated.pdf','Ben_Tartaglia_CV.pdf','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf']:
+              with urllib.request.urlopen('https://bentartaglia.tech/'+p,timeout=15) as r:
+                  data=r.read(); assert r.status==200 and data==pathlib.Path(p).read_bytes()
+                  print('PASS PDF',p,hashlib.sha256(data).hexdigest(),flush=True)
+          print('BT_BRANDED_LINK_RELEASE_PASS',flush=True)
           PY
