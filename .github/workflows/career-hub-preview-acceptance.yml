@@ -1,0 +1,82 @@
+name: Career Hub isolated preview acceptance
+on:
+  push:
+    branches: ['ben/awa-1163-career-hub-phase-a']
+    paths: ['career-hub.html', '.github/workflows/career-hub-preview-acceptance.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install existing renderer version
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install chromium
+      - name: Acceptance (local loopback only)
+        run: |
+          set -e
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/career-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          mkdir -p /tmp/career-preview
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import { readFile } from 'node:fs/promises';
+          import assert from 'node:assert/strict';
+          const base='http://127.0.0.1:8765/';
+          const browser=await chromium.launch({headless:true});
+          const expected=['Ben_Tartaglia_Resume_2026-10_Updated.pdf','Ben_Tartaglia_CV.pdf','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf'];
+          try {
+            for(const width of [320,390,1440]){
+              const page=await browser.newPage({viewport:{width,height:850},acceptDownloads:true});
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+              let response=await page.goto(base+'career-hub.html');
+              assert.equal(response.status(),200);
+              assert.equal(await page.title(),'Ben Tartaglia | Career Hub');
+              const links=page.locator('main a[href]');
+              assert.equal(await links.count(),18);
+              assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+              const order=await links.evaluateAll(as=>as.map(a=>a.getAttribute('href')));
+              for(let i=0;i<order.length;i++){
+                await page.keyboard.press('Tab');
+                assert.equal(await page.locator(':focus').getAttribute('href'),order[i]);
+              }
+              assert.equal(errors.length,0,errors.join('\n'));
+              console.log('PASS layout/overflow/18-link keyboard order',width);
+              await page.locator('body').click({position:{x:4,y:4}});
+              await page.screenshot({path:'/tmp/career-preview/hub-'+width+'.png',fullPage:true});
+              if(width===390){
+                const buttons=page.locator('a[download]');
+                assert.equal(await buttons.count(),3);
+                for(let i=0;i<expected.length;i++){
+                  const [d]=await Promise.all([page.waitForEvent('download'),buttons.nth(i).click()]);
+                  assert.equal(d.suggestedFilename(),expected[i]);
+                  assert.deepEqual(await readFile(await d.path()),await readFile(expected[i]));
+                  console.log('PASS real download exact bytes',expected[i]);
+                }
+                for(const route of ['resume.html','cv.html','executive-impact.html']){
+                  assert.equal((await page.goto(base+route)).status(),200);
+                  console.log('PASS document page',route);
+                }
+              }
+              await page.close();
+            }
+          } finally {await browser.close()}
+          console.log('BT_PHASE_A_BROWSER_ACCEPTANCE_PASS');
+          JS
+      - name: Retain public-content review screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: career-hub-preview-screenshots
+          path: /tmp/career-preview/
+          retention-days: 1
