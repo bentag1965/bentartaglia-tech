@@ -8,26 +8,40 @@ permissions:
 jobs:
   http:
     runs-on: ubuntu-24.04
-    timeout-minutes: 4
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Diagnose prior production HTML byte differences only
+      - name: Verify production hub and existing assets
         run: |
           python3 - <<'PY'
-          import pathlib, urllib.request, difflib, hashlib
+          import pathlib, hashlib, urllib.request, urllib.parse, time, re, socket
           base='https://bentartaglia.tech/'
-          for path in ['index.html','professional.html','resume.html','cv.html','executive-impact.html']:
-              with urllib.request.urlopen(urllib.request.Request(base+path,headers={'User-Agent':'BenTartaglia-Career-Hub-Acceptance/1.0','Accept-Encoding':'identity','Cache-Control':'no-cache'}),timeout=15) as r:
-                  a=pathlib.Path(path).read_text()
-                  b=r.read().decode('utf-8')
-                  print('ROUTE',path,r.status,'source',len(a),'live',len(b),'url',r.url)
-                  print('LIVE_SHA256',hashlib.sha256(b.encode()).hexdigest())
-                  matcher=difflib.SequenceMatcher(None,a,b,autojunk=False)
-                  changes=[x for x in matcher.get_opcodes() if x[0]!='equal']
-                  print('DIFF_COUNT',len(changes))
-                  for op,i,j,k,l in changes[:15]:
-                      print('DIFF',op,'old',repr(a[i:j][:500]),'new',repr(b[k:l][:500]))
-          print('BT_PRODUCTION_HTML_DIAGNOSTIC_COMPLETE')
+          def fetch(p):
+              with urllib.request.urlopen(urllib.request.Request(base+p,headers={'User-Agent':'BenTartaglia-Career-Hub-Acceptance/1.0','Accept-Encoding':'identity','Cache-Control':'no-cache'}),timeout=12) as r:
+                  assert r.status==200 and urllib.parse.urlparse(r.url).hostname=='bentartaglia.tech'
+                  return r.read(),r.headers
+          def equivalent(p,b):
+              expected=pathlib.Path(p).read_bytes()
+              if b==expected: return True
+              if not p.endswith('.html'): return False
+              matches=list(re.finditer(rb'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"]+"[^>]*data-cf-beacon=[\x27"][^>]*></script>\n?',b))
+              return len(matches)==1 and b[:matches[0].start()]+b[matches[0].end():]==expected
+          for i in range(16):
+              try:
+                  b,h=fetch('career-hub.html')
+                  if equivalent('career-hub.html',b): break
+              except Exception as e: print('WAIT_DEPLOY',i,str(e),flush=True)
+              time.sleep(7)
+          else: raise SystemExit('PRODUCTION_HUB_NOT_VERIFIED')
+          files=['career-hub.html','index.html','professional.html','resume.html','cv.html','executive-impact.html','case-studies.html','lab.html','research.html','writing.html','about.html','styles.css','analytics-events.js','Ben_Tartaglia_Resume_2026-10_Updated.pdf','Ben_Tartaglia_CV.pdf','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf']
+          for p in files:
+              b,h=fetch(p)
+              assert equivalent(p,b),p+' content differs beyond approved analytics insertion'
+              if p.endswith('.pdf'): assert b.startswith(b'%PDF-') and 'application/pdf' in h.get('Content-Type','')
+              print('PASS',p,len(b),hashlib.sha256(b).hexdigest(),flush=True)
+          print('BT_PRODUCTION_CANONICAL_16_PASS',flush=True)
+          try: print('LINKS_DNS_OBSERVED',socket.getaddrinfo('links.bentartaglia.tech',443)[0][4][0])
+          except socket.gaierror: print('LINKS_DNS_NOT_RESOLVING')
           PY
