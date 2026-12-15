@@ -26,12 +26,13 @@
     try { url = new URL(link.getAttribute('href'), location.href); } catch (_) { return; }
     var name = '', detail = '';
     var filename = url.pathname.split('/').pop().toLowerCase();
-    if (/ben_tartaglia_resume.*\.pdf$/.test(filename)) { name='portfolio_document_download'; detail='resume'; }
-    else if (/ben_tartaglia_executive_impact.*\.pdf$/.test(filename)) { name='portfolio_document_download'; detail='impact_sheet'; }
+    if (url.origin === location.origin && /ben_tartaglia_resume.*\.pdf$/.test(filename)) { name='portfolio_document_download'; detail='resume'; }
+    else if (url.origin === location.origin && /^ben_tartaglia_cv\.pdf$/.test(filename)) { name='portfolio_document_download'; detail='cv'; }
+    else if (url.origin === location.origin && /ben_tartaglia_executive_impact.*\.pdf$/.test(filename)) { name='portfolio_document_download'; detail='impact_sheet'; }
     else if (url.protocol === 'mailto:') { name='portfolio_contact_click'; detail='email'; }
     else if (url.protocol === 'tel:') { name='portfolio_contact_click'; detail='phone'; }
     else if (url.hostname === 'www.linkedin.com' || url.hostname === 'linkedin.com') { name='portfolio_outbound_click'; detail='linkedin'; }
     else if (url.hostname === 'github.com') { name='portfolio_outbound_click'; detail='github'; }
-    if (name) send(name,{kind:detail,page:location.pathname});
+    if (name) send(name,Object.assign({kind:detail,page:location.pathname},campaign));
   }, {capture:true});
 })();
