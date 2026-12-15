@@ -1,4 +1,4 @@
-name: Career Hub deployed route acceptance
+name: Career Hub Phase B production script acceptance
 on:
   push:
     branches: ['ben/awa-1163-career-hub-phase-a']
@@ -12,46 +12,34 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: '8db23cbcf6e930fc9a92e05a8d0cd0a97cfd4386'
           persist-credentials: false
-      - name: Verify branded DNS, TLS, redirect, query preservation and page
+      - name: Verify approved live analytics script and page binding
         run: |
           python3 - <<'PY'
-          import pathlib, hashlib, urllib.request, urllib.error, urllib.parse, time, ssl, socket
-          host='links.bentartaglia.tech'
-          target='https://bentartaglia.tech/career-hub.html'
-          class NoRedirect(urllib.request.HTTPRedirectHandler):
-              def redirect_request(self,*args,**kwargs): return None
-          opener=urllib.request.build_opener(NoRedirect())
-          def request(url): return urllib.request.Request(url,headers={'User-Agent':'BenTartaglia-Career-Hub-Acceptance/1.0','Accept-Encoding':'identity','Cache-Control':'no-cache'})
-          query='utm_source=acceptance_test&utm_medium=qr&utm_campaign=career_hub'
-          def redirect(url):
+          import pathlib, hashlib, urllib.request, time, re
+          base='https://bentartaglia.tech'
+          expected=pathlib.Path('analytics-events.js').read_bytes()
+          def get(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'BenTartaglia-Career-Hub-Acceptance/1.0','Accept-Encoding':'identity','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req,timeout=12) as r:
+                  assert r.status==200
+                  return r.read(),r.headers.get_content_type()
+          for i in range(20):
               try:
-                  with opener.open(request(url),timeout=12) as r: return r.status,r.headers.get('Location')
-              except urllib.error.HTTPError as e: return e.code,e.headers.get('Location')
-          for i in range(16):
-              try:
-                  ips=socket.getaddrinfo(host,443)
-                  with socket.create_connection((host,443),timeout=12) as conn:
-                      with ssl.create_default_context().wrap_socket(conn,server_hostname=host) as tls:
-                          assert tls.getpeercert()
-                          print('PASS DNS_AND_TRUSTED_TLS',tls.version(),flush=True)
-                  code,loc=redirect('https://'+host+'/?'+query)
-                  print('REDIRECT',code,loc,flush=True)
-                  assert code==302 and loc==target+'?'+query, 'unexpected redirect or lost query'
-                  break
-              except Exception as e: print('WAIT_BRANDED',i,str(e),flush=True);time.sleep(7)
-          else: raise SystemExit('BRANDED_REDIRECT_NOT_VERIFIED')
-          for url in ['https://'+host+'/', 'http://'+host+'/', 'https://'+host+'/?'+query]:
-              print('CHECK',url,flush=True)
-              with urllib.request.urlopen(request(url),timeout=15) as r:
-                  body=r.read(); final=urllib.parse.urlparse(r.url)
-                  assert r.status==200 and final.hostname=='bentartaglia.tech' and final.path in ['/career-hub','/career-hub.html']
-                  assert b'Ben Tartaglia | Career Hub' in body and b'Ben_Tartaglia_CV.pdf' in body
-                  if '?' in url: assert final.query==query,'missing query on final page'
-                  print('PASS',url,'=>',r.url,flush=True)
-          for p in ['Ben_Tartaglia_Resume_2026-10_Updated.pdf','Ben_Tartaglia_CV.pdf','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf']:
-              with urllib.request.urlopen(request('https://bentartaglia.tech/'+p),timeout=15) as r:
-                  data=r.read(); assert r.status==200 and data==pathlib.Path(p).read_bytes()
-                  print('PASS PDF',p,hashlib.sha256(data).hexdigest(),flush=True)
-          print('BT_BRANDED_LINK_RELEASE_PASS',flush=True)
+                  data,mime=get(base+'/analytics-events.js')
+                  if data==expected:
+                      print('PASS LIVE_ANALYTICS_EXACT',hashlib.sha256(data).hexdigest(),mime,flush=True)
+                      assert 'javascript' in mime
+                      break
+                  print('WAIT_ANALYTICS',i,'live hash',hashlib.sha256(data).hexdigest(),flush=True)
+              except Exception as e: print('WAIT_ANALYTICS',i,str(e),flush=True)
+              time.sleep(7)
+          else: raise SystemExit('LIVE_ANALYTICS_NOT_VERIFIED')
+          page,mime=get(base+'/career-hub')
+          assert mime=='text/html'
+          assert len(re.findall(rb'<script[^>]*src=["\x27]analytics-events\.js["\x27]',page,re.I))==1
+          assert b'Ben_Tartaglia_CV.pdf' in page
+          print('PASS SINGLE_SCRIPT_AND_CV_BINDING',flush=True)
+          print('BT_PHASE_B_LIVE_BYTES_PASS',flush=True)
           PY
