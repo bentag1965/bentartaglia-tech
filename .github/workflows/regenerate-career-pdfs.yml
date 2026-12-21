@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [resume.html, executive-impact.html, styles.css, career-accomplishments.json, scripts/sync-career-content.mjs, professional.html, index.html, case-studies.html, case-study-international-infrastructure.html, .github/workflows/regenerate-career-pdfs.yml]
+    paths: [resume.html, cv.html, executive-impact.html, styles.css, career-accomplishments.json, scripts/sync-career-content.mjs, professional.html, index.html, case-studies.html, case-study-international-infrastructure.html, .github/workflows/regenerate-career-pdfs.yml]
 permissions:
   contents: write
 concurrency:
@@ -39,6 +39,7 @@ jobs:
           try {
             for (const [source,target] of [
               ['resume.html','Ben_Tartaglia_Resume_2026-10_Updated.pdf'],
+              ['cv.html','Ben_Tartaglia_CV.pdf'],
               ['executive-impact.html','Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf']
             ]) {
               const page = await browser.newPage();
@@ -53,7 +54,7 @@ jobs:
           JS
       - name: Verify extracted content
         run: |
-          for pdf in Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf; do
+          for pdf in Ben_Tartaglia_CV.pdf Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf; do
             pdftotext "$pdf" /tmp/career.raw
             tr -s '[:space:]' ' ' < /tmp/career.raw > /tmp/career.txt
             echo "Validating $pdf"
@@ -71,11 +72,12 @@ jobs:
         with:
           name: career-pdfs
           path: |
+            Ben_Tartaglia_CV.pdf
             Ben_Tartaglia_Resume_2026-10_Updated.pdf
             Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
       - name: Publish regenerated downloads
         run: |
-          git add resume.html executive-impact.html professional.html index.html case-studies.html case-study-international-infrastructure.html career-cover-letter-excerpt.txt Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
+          git add cv.html Ben_Tartaglia_CV.pdf resume.html executive-impact.html professional.html index.html case-studies.html case-study-international-infrastructure.html career-cover-letter-excerpt.txt Ben_Tartaglia_Resume_2026-10_Updated.pdf Ben_Tartaglia_Executive_Impact_Sheet_2026_Updated.pdf
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
