@@ -12,7 +12,7 @@ const detailed = summary+' '+hp.details.join('; ')+'. '+nb.details.join('; ')+'.
 const li = s=>'<li>'+esc(s)+'</li>';
 const blocks={
   'resume.html':{ 'infra-summary':li(summary), 'hp-experience':[hp.summary,...hp.details].map(li).join(''), 'nb-experience':[nb.summary,...nb.details].map(li).join('') },
-  'executive-impact.html':{'infra-impact':'<li><b>International infrastructure modernization:</b> '+esc(detailed)+'</li>'},
+  'executive-impact.html':{'infra-impact':'<li><b>International infrastructure modernization:</b> '+esc(summary)+' Tested cellular failover supported business continuity.</li>'},
   'professional.html':{'infra-profile':'<p class="wide-copy">'+esc(detailed)+'</p>'},
   'index.html':{'infra-card':'<p>'+esc(summary)+'</p>'},
   'case-studies.html':{'infra-card':'<p>'+esc(summary)+'</p>'},
